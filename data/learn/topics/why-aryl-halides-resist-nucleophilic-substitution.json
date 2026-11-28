@@ -1,0 +1,125 @@
+{
+ "status": "ready",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Haloalkanes and Haloarenes",
+ "video": {
+  "pending": true
+ },
+ "thumb": "thumb.jpg",
+ "id": "LEARN-C12-CHE-ARYL-HALIDE-RESIST",
+ "slug": "why-aryl-halides-resist-nucleophilic-substitution",
+ "topic": "Why aryl halides resist nucleophilic substitution",
+ "title": "Why Aryl Halides Resist Nucleophilic Substitution: 4 Reasons",
+ "series": 511,
+ "studioJob": "aryl-halide-resist",
+ "reelId": "STUDIO-ARYL-HALIDE-RESIST",
+ "summary": "Haloalkanes swap their halogen easily; chlorobenzene does not react with OH⁻ at room temperature. Four reasons explain why. In this lesson: resonance gives C-Cl partial double bond character (169 pm vs 177 pm), the sp2 carbon (33 % s-character) holds the bond pair tight, the phenyl cation is not resonance-stabilised (empty sp2 orbital perpendicular to the pi-cloud, so no SN1), and the electron-rich ring repels the nucleophile (no SN2). Quiz: chlorobenzene, vinyl chloride or cyclohexyl chloride.",
+ "notes": {
+  "pdf": "notes.pdf",
+  "title": "Why Aryl Halides Resist Nucleophilic Substitution",
+  "blurb": "the observation, the four reasons, solved question"
+ },
+ "worksheetKind": "cbse",
+ "worksheetCount": 10,
+ "dppCount": 10,
+ "tags": [
+  "aryl halides",
+  "chlorobenzene",
+  "nucleophilic substitution",
+  "resonance",
+  "phenyl cation",
+  "sp2 hybridisation",
+  "haloarenes"
+ ],
+ "keyPoints": [
+  "**Resonance**: **Partial double bond** character. Shorter bond = **stronger** bond.",
+  "**sp² carbon**: Holds the C–Cl pair **tight**. Harder to **break**.",
+  "**Phenyl cation**: Exam **trap**: it is NOT stabilised. The empty orbital lies **in the ring plane**.",
+  "**Repulsion**: The back of C–Cl lies **inside the ring**. Cyclohexyl chloride (**sp³**) reacts far more easily."
+ ],
+ "sections": [
+  {
+   "h": "The observation",
+   "blocks": [
+    {
+     "p": "CH₃CH₂Cl + OH⁻ → CH₃CH₂OH + Cl⁻ happens readily. C₆H₅Cl + OH⁻ shows no reaction under ordinary conditions: aryl halides are extremely less reactive towards nucleophilic substitution."
+    }
+   ]
+  },
+  {
+   "h": "The four reasons",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Reason",
+       "What happens",
+       "Effect"
+      ],
+      "rows": [
+       [
+        "1 · Resonance",
+        "A lone pair of Cl is delocalised into the ring; the C–Cl bond gets partial double-bond character (− charge on ortho and para carbons in the resonance structures).",
+        "C–Cl shorter: 169 pm in chlorobenzene vs 177 pm in haloalkanes; stronger, harder to break."
+       ],
+       [
+        "2 · Hybridisation",
+        "The carbon bonded to Cl is sp² (33 % s-character) instead of sp³ (25 %).",
+        "More electronegative; holds the C–Cl electron pair more tightly."
+       ],
+       [
+        "3 · Phenyl cation",
+        "If C–Cl ionised, C₆H₅⁺ would form. Its empty orbital is an sp² orbital in the plane of the ring, perpendicular to the p orbitals of the π-cloud.",
+        "No overlap, no resonance stabilisation: SN1 is ruled out."
+       ],
+       [
+        "4 · Repulsion",
+        "The electron-rich nucleophile is repelled by the electron-rich π-cloud; the back side of C–Cl lies inside the ring.",
+        "Approach and backside attack are blocked: SN2 is ruled out."
+       ]
+      ]
+     }
+    },
+    {
+     "list": [
+      "✗ The phenyl cation is resonance-stabilised (it is not: the empty sp² orbital is perpendicular to the π system).",
+      "✗ The C–Cl bond is longer in chlorobenzene (it is shorter: 169 pm vs 177 pm)."
+     ]
+    },
+    {
+     "p": "The lock can be opened: at about 623 K and 300 atm, NaOH converts chlorobenzene into phenol (Dow process); –NO₂ groups at ortho / para positions make the substitution much easier."
+    }
+   ]
+  },
+  {
+   "h": "Solved question",
+   "blocks": [
+    {
+     "p": "**Q.** Most reactive towards nucleophilic substitution: chlorobenzene, vinyl chloride or cyclohexyl chloride? **Cyclohexyl chloride**: sp³ carbon, no resonance. Chlorobenzene and vinyl chloride both have an sp² C–Cl with resonance."
+    }
+   ]
+  }
+ ],
+ "simulation": {
+  "decision": "NOT_REQUIRED",
+  "reason": "The idea is a fixed sequence of steps drawn in the video and the notes; there is no continuous variable for a student to explore."
+ },
+ "related": [
+  "wurtz-reaction"
+ ],
+ "pyq": [
+  {
+   "exam": "JEE Main 2019 (12 April, Shift 2)",
+   "q": "Which one of the following is likely to give a precipitate with AgNO₃ solution?",
+   "options": [
+    "CH₂=CH–Cl",
+    "(CH₃)₃CCl",
+    "CCl₄",
+    "CHCl₃"
+   ],
+   "answer": 1,
+   "explain": "(CH₃)₃CCl ionises to the stable 3° carbocation; Cl⁻ gives AgCl. Vinyl chloride does not ionise (resonance, sp² C–Cl, unstable vinyl cation); CCl₄ and CHCl₃ do not ionise."
+  }
+ ]
+}
