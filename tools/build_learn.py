@@ -302,6 +302,8 @@ def shell(title, desc, canon, up, body):
 <link rel="stylesheet" href="%(up)ssite/site.css">
 <link rel="stylesheet" href="%(up)slearn/learn.css">
 <link rel="icon" href="%(up)ssite/icons/mark.svg">
+<script data-goatcounter="https://prayogx.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body class="learn">
 <a class="skip" href="#main">Skip to content</a>

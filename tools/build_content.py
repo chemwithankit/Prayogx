@@ -162,6 +162,8 @@ def stub_pages(published):
 <meta property="og:url" content="%(url)s">
 <link rel="apple-touch-icon" href="../../site/icons/icon-192.png">
 <script type="application/ld+json">%(ld)s</script>
+<script data-goatcounter="https://prayogx.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
 <style>
  .stub{max-width:780px;margin:0 auto;padding:26px 20px 60px}
  .stub h1{font-size:25px;line-height:1.25;margin:10px 0 12px}
