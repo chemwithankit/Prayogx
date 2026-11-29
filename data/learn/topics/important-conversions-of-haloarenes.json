@@ -1,0 +1,120 @@
+{
+ "status": "ready",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Haloalkanes and Haloarenes",
+ "video": {
+  "pending": true
+ },
+ "thumb": "thumb.jpg",
+ "id": "LEARN-C12-CHE-HALOARENE-CONVERSIONS",
+ "slug": "important-conversions-of-haloarenes",
+ "topic": "Question reel: haloarene reactions and conversions",
+ "title": "Important Conversions of Haloarenes, Step by Step",
+ "series": 515,
+ "studioJob": "haloarene-conversions",
+ "reelId": "STUDIO-HALOARENE-CONVERSIONS",
+ "summary": "Look at the starting compound and the final product, then break the route into logical steps. Four conversions, one step at a time. In this lesson: chlorobenzene to p-nitrophenol (nitration, separate para, aq. NaOH at 443 K, acidify), benzene to p-bromonitrobenzene (bromination first, then nitration: order matters), aniline to biphenyl (diazotisation, Sandmeyer, Fittig) and toluene to benzyl alcohol (Cl2 with UV light on the side chain, then aq. KOH).",
+ "notes": {
+  "pdf": "notes.pdf",
+  "title": "Important Conversions of Haloarenes, Step by Step",
+  "blurb": "chlorobenzene → p-nitrophenol, benzene → p-bromonitrobenzene, toluene → benzyl alcohol, summary"
+ },
+ "worksheetKind": "cbse",
+ "worksheetCount": 10,
+ "dppCount": 10,
+ "tags": [
+  "haloarene conversions",
+  "chlorobenzene",
+  "p-nitrophenol",
+  "Sandmeyer reaction",
+  "Fittig reaction",
+  "benzyl alcohol",
+  "organic conversions"
+ ],
+ "keyPoints": [
+  "**Chlorobenzene → p-nitrophenol**: NO₂ goes on **first**. Then Cl is replaced by **OH**.",
+  "**Benzene → p-bromonitrobenzene**: Br is **o / p directing**; para is major. **Order matters**.",
+  "**Aniline → biphenyl**: Diazonium salt → **chlorobenzene**. Two of them couple → **biphenyl**.",
+  "**Toluene → benzyl alcohol**: The **side chain** reacts, not the ring. Benzyl chloride → **benzyl alcohol**."
+ ],
+ "sections": [
+  {
+   "h": "Chlorobenzene → p-nitrophenol",
+   "blocks": [
+    {
+     "p": "Why this order: without –NO₂, chlorobenzene needs 623 K and 300 atm."
+    }
+   ]
+  },
+  {
+   "h": "Benzene → p-bromonitrobenzene",
+   "blocks": [
+    {
+     "p": "✗ Nitration first: –NO₂ is meta directing, so bromination would give m-bromonitrobenzene. The order matters."
+    }
+   ]
+  },
+  {
+   "h": "Toluene → benzyl alcohol",
+   "blocks": [
+    {
+     "p": "Cl₂ with a Lewis acid (FeCl₃) in the dark substitutes the ring (o/p-chlorotoluene); Cl₂ with UV light or heat substitutes the side chain."
+    }
+   ]
+  },
+  {
+   "h": "Summary",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Conversion",
+       "Route"
+      ],
+      "rows": [
+       [
+        "chlorobenzene → p-nitrophenol",
+        "HNO₃/H₂SO₄ → separate p → aq. NaOH, 443 K → H⁺"
+       ],
+       [
+        "benzene → p-bromonitrobenzene",
+        "Br₂/FeBr₃ → HNO₃/H₂SO₄"
+       ],
+       [
+        "aniline → biphenyl",
+        "NaNO₂/HCl (273–278 K) → CuCl/HCl → Na, dry ether"
+       ],
+       [
+        "toluene → benzyl alcohol",
+        "Cl₂, hν → aq. KOH"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "simulation": {
+  "decision": "NOT_REQUIRED",
+  "reason": "The idea is a fixed sequence of steps drawn in the video and the notes; there is no continuous variable for a student to explore."
+ },
+ "related": [
+  "wurtz-fittig-vs-fittig-reaction",
+  "how-no2-activates-nucleophilic-substitution-in-haloarenes"
+ ],
+ "pyq": [
+  {
+   "exam": "JEE Main 2021 (26 February, Shift 2)",
+   "q": "Match List-I with List-II.**List-I:** (a) Wurtz reaction (b) Sandmeyer reaction (c) Fittig reaction (d) Gattermann reaction**List-II:** (i) 2C₆H₅Cl + 2Na → C₆H₅–C₆H₅ + 2NaCl (ether) (ii) 2CH₃CH₂Cl + 2Na → C₂H₅–C₂H₅ + 2NaCl (ether) (iii) C₆H₅N₂⁺Cl⁻ + Cu / HCl → C₆H₅Cl + N₂ (iv) C₆H₅N₂⁺Cl⁻ + CuCl / HCl → C₆H₅Cl + N₂",
+   "options": [
+    "(a)–(iii), (b)–(iv), (c)–(i), (d)–(ii)",
+    "(a)–(ii), (b)–(i), (c)–(iv), (d)–(iii)",
+    "(a)–(iii), (b)–(i), (c)–(iv), (d)–(ii)",
+    "(a)–(ii), (b)–(iv), (c)–(i), (d)–(iii)"
+   ],
+   "answer": 3,
+   "explain": "Wurtz → (ii), Sandmeyer → (iv) CuCl/HCl, Fittig → (i), Gattermann → (iii) Cu/HCl."
+  }
+ ]
+}

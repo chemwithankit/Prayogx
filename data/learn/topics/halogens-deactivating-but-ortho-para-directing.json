@@ -1,0 +1,153 @@
+{
+ "status": "ready",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Haloalkanes and Haloarenes",
+ "video": {
+  "pending": true
+ },
+ "thumb": "thumb.jpg",
+ "id": "LEARN-C12-CHE-HALOARENE-EAS-ORIENTATION",
+ "slug": "halogens-deactivating-but-ortho-para-directing",
+ "topic": "Electrophilic substitution in haloarenes",
+ "title": "Halogens: Deactivating but Ortho-Para Directing",
+ "series": 513,
+ "studioJob": "haloarene-eas-orientation",
+ "reelId": "STUDIO-HALOARENE-EAS-ORIENTATION",
+ "summary": "Chlorine slows electrophilic substitution down (−I) yet sends the electrophile to ortho and para (+R). Both effects at once. In this lesson: Why is chlorine deactivating yet ortho-para directing (NCERT 6.7.4)? The -I effect withdraws sigma electrons and slows electrophilic substitution; the +R effect of its lone pairs puts electron density at ortho and para and stabilises the arenium ion there. Nitration of chlorobenzene gives ortho and para products, para major. Deactivating does not mean meta directing.",
+ "notes": {
+  "pdf": "notes.pdf",
+  "title": "Halogens",
+  "blurb": "−i effect: deactivation, +r effect: direction, both together, reactions of chlorobenzene (o + p products, para usually major)"
+ },
+ "worksheetKind": "cbse",
+ "worksheetCount": 10,
+ "dppCount": 10,
+ "tags": [
+  "haloarenes",
+  "chlorobenzene",
+  "electrophilic substitution",
+  "ortho para directing",
+  "inductive effect",
+  "resonance effect",
+  "nitration"
+ ],
+ "keyPoints": [
+  "**−I effect**: Less reactive than **benzene**. Halogens are **deactivating**.",
+  "**+R effect**: E⁺ attacks **o / p**. Halogens are **ortho–para directing**.",
+  "**Why o / p**: Meta attack gets **no** such help. Shown step by step for **nitration**.",
+  "**Nitration**: Para: **less steric hindrance**. Deactivating **≠** meta directing."
+ ],
+ "sections": [
+  {
+   "h": "−I effect: deactivation",
+   "blocks": [
+    {
+     "p": "Chlorine is more electronegative than carbon, so it withdraws electron density through the σ bond (negative inductive effect, −I). The ring's electron density falls, so chlorobenzene is **less reactive** than benzene towards electrophiles."
+    }
+   ]
+  },
+  {
+   "h": "+R effect: direction",
+   "blocks": [
+    {
+     "p": "Chlorine's lone pairs are delocalised into the ring by resonance (+R). The resonance structures put extra electron density (δ−) on the **ortho and para** carbons, so the electrophile attacks there."
+    }
+   ]
+  },
+  {
+   "h": "Both together",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Effect",
+       "Acts through",
+       "Decides"
+      ],
+      "rows": [
+       [
+        "−I (stronger)",
+        "σ bond",
+        "overall rate: **deactivating**"
+       ],
+       [
+        "+R",
+        "π system (lone pair)",
+        "position: **ortho–para directing**"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Ortho or para attack gives an arenium ion with + next to Cl, which Cl's lone pair stabilises; meta attack gets no such help."
+    }
+   ]
+  },
+  {
+   "h": "Reactions of chlorobenzene (o + p products, para usually major)",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Reaction",
+       "Reagent",
+       "Products"
+      ],
+      "rows": [
+       [
+        "Halogenation",
+        "Cl₂, anhydrous FeCl₃",
+        "1,2- and 1,4-dichlorobenzene"
+       ],
+       [
+        "Nitration",
+        "conc. HNO₃ + conc. H₂SO₄",
+        "1-chloro-2-nitro- (minor) and 1-chloro-4-nitrobenzene (major)"
+       ],
+       [
+        "Sulphonation",
+        "conc. H₂SO₄",
+        "2- and 4-chlorobenzenesulphonic acid (major)"
+       ],
+       [
+        "Friedel–Crafts alkylation",
+        "CH₃Cl, anhydrous AlCl₃",
+        "2- and 4-chlorotoluene"
+       ],
+       [
+        "Friedel–Crafts acylation",
+        "CH₃COCl, anhydrous AlCl₃",
+        "2- and 4-chloroacetophenone"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Para is major mainly because of less steric hindrance."
+    },
+    {
+     "list": [
+      "✗ Deactivating means meta directing (not for halogens: they are deactivating but ortho–para directing).",
+      "✗ Chlorobenzene reacts faster than benzene in nitration (slower: −I wins on rate)."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Solved question",
+   "blocks": [
+    {
+     "p": "**Q.** Arrange benzene, chlorobenzene, nitrobenzene and toluene in decreasing reactivity towards nitration.**A.** toluene > benzene > chlorobenzene > nitrobenzene."
+    }
+   ]
+  }
+ ],
+ "simulation": {
+  "decision": "NOT_REQUIRED",
+  "reason": "The idea is a fixed sequence of steps drawn in the video and the notes; there is no continuous variable for a student to explore."
+ },
+ "related": [
+  "how-no2-activates-nucleophilic-substitution-in-haloarenes"
+ ]
+}

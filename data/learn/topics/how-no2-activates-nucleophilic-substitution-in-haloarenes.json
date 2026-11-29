@@ -1,0 +1,151 @@
+{
+ "status": "ready",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Haloalkanes and Haloarenes",
+ "video": {
+  "pending": true
+ },
+ "thumb": "thumb.jpg",
+ "id": "LEARN-C12-CHE-NO2-ACTIVATED-SUBSTITUTION",
+ "slug": "how-no2-activates-nucleophilic-substitution-in-haloarenes",
+ "topic": "Nucleophilic substitution in haloarenes with –NO2 groups",
+ "title": "How NO2 Makes Nucleophilic Substitution Easy in Haloarenes",
+ "series": 512,
+ "studioJob": "no2-activated-substitution",
+ "reelId": "STUDIO-NO2-ACTIVATED-SUBSTITUTION",
+ "summary": "Chlorobenzene resists OH⁻. Put an –NO₂ group at ortho or para and the substitution becomes easy, because –NO₂ stabilises the negatively charged intermediate. In this lesson: 443 K, 368 K, 323 K.",
+ "notes": {
+  "pdf": "notes.pdf",
+  "title": "How NO2 Makes Nucleophilic Substitution Easy in Haloarenes",
+  "blurb": "the basic fact, what –no₂ changes, why: the intermediate, ortho / para vs meta"
+ },
+ "worksheetKind": "cbse",
+ "worksheetCount": 10,
+ "dppCount": 10,
+ "tags": [
+  "nucleophilic aromatic substitution",
+  "p-nitrochlorobenzene",
+  "nitro group",
+  "Meisenheimer complex",
+  "p-nitrophenol",
+  "haloarenes",
+  "resonance"
+ ],
+ "keyPoints": [
+  "**–NO₂ activates**: Chlorobenzene alone: **no easy** substitution. With o / p –NO₂: **much easier**.",
+  "**The intermediate**: That carbon becomes **sp³** for a moment. Then **Cl⁻ leaves**, aromaticity returns.",
+  "**Why NO₂ helps**: Resonance spreads the **negative charge**. Stable intermediate = **faster reaction**.",
+  "**Meta does not**: meta-NO₂: **no** extra stabilisation. o / p-nitro > **meta**."
+ ],
+ "sections": [
+  {
+   "h": "The basic fact",
+   "blocks": [
+    {
+     "p": "In a haloarene the halogen is bonded directly to the benzene ring. Chlorobenzene does not undergo nucleophilic substitution easily: it needs NaOH at about 623 K and 300 atm to give phenol."
+    }
+   ]
+  },
+  {
+   "h": "What –NO₂ changes",
+   "blocks": [
+    {
+     "p": "A strong electron-withdrawing group such as –NO₂ at the **ortho or para** position makes the substitution much easier."
+    }
+   ]
+  },
+  {
+   "h": "Why: the intermediate",
+   "blocks": [
+    {
+     "p": "The nucleophile (OH⁻) carries a negative charge. When it attacks the carbon bearing Cl, that carbon becomes sp³ and a **negatively charged intermediate** (a carbanion, also called a Meisenheimer complex) forms. The negative charge is spread by resonance to the carbons ortho and para to the attacked carbon."
+    },
+    {
+     "p": "When –NO₂ sits at ortho or para, one resonance structure puts the negative charge on the carbon bearing –NO₂, and the charge moves onto the oxygen atoms of –NO₂. This **stabilises the intermediate**, so the reaction proceeds more easily. Then Cl⁻ leaves and the ring becomes aromatic again."
+    }
+   ]
+  },
+  {
+   "h": "Ortho / para vs meta",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "–NO₂ position",
+       "Charge reaches the C bearing –NO₂?",
+       "Result"
+      ],
+      "rows": [
+       [
+        "ortho or para",
+        "Yes, delocalised onto –NO₂",
+        "intermediate stabilised: **more reactive**"
+       ],
+       [
+        "meta",
+        "No, never on that carbon",
+        "no such stabilisation: much less reactive"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Position and number",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Compound",
+       "Conditions (aq. NaOH, then H⁺)"
+      ],
+      "rows": [
+       [
+        "chlorobenzene",
+        "623 K, 300 atm"
+       ],
+       [
+        "p-nitrochlorobenzene (or o-)",
+        "443 K → p-nitrophenol"
+       ],
+       [
+        "2,4-dinitrochlorobenzene",
+        "368 K"
+       ],
+       [
+        "2,4,6-trinitrochlorobenzene",
+        "warm water, 323 K"
+       ]
+      ]
+     }
+    },
+    {
+     "list": [
+      "✗ –NO₂ at meta activates just as well (it does not: the negative charge never reaches the carbon bearing –NO₂).",
+      "✗ –NO₂ makes the C–Cl bond weaker (the reason is the stabilised intermediate)."
+     ]
+    },
+    {
+     "p": "Next time you see –NO₂, ask: can it stabilise the intermediate? Only at ortho or para, and more –NO₂ groups mean an easier reaction."
+    }
+   ]
+  },
+  {
+   "h": "Solved question",
+   "blocks": [
+    {
+     "p": "**Q.** Arrange in increasing reactivity towards aq. NaOH: chlorobenzene, p-nitrochlorobenzene, 2,4-dinitrochlorobenzene, m-nitrochlorobenzene.**A.** chlorobenzene < m-nitrochlorobenzene < p-nitrochlorobenzene < 2,4-dinitrochlorobenzene. (The m-isomer is only slightly activated, by the –I effect.)"
+    }
+   ]
+  }
+ ],
+ "simulation": {
+  "decision": "NOT_REQUIRED",
+  "reason": "The idea is a fixed sequence of steps drawn in the video and the notes; there is no continuous variable for a student to explore."
+ },
+ "related": [
+  "why-aryl-halides-resist-nucleophilic-substitution"
+ ]
+}

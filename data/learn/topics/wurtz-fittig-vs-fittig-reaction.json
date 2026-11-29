@@ -1,0 +1,157 @@
+{
+ "status": "ready",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Haloalkanes and Haloarenes",
+ "video": {
+  "pending": true
+ },
+ "thumb": "thumb.jpg",
+ "id": "LEARN-C12-CHE-WURTZ-FITTIG",
+ "slug": "wurtz-fittig-vs-fittig-reaction",
+ "topic": "Wurtz–Fittig and Fittig reactions",
+ "title": "Wurtz-Fittig vs Fittig Reaction: Never Confuse Them Again",
+ "series": 514,
+ "studioJob": "wurtz-fittig",
+ "reelId": "STUDIO-WURTZ-FITTIG",
+ "summary": "Two coupling reactions with sodium in dry ether. Look at the reactants: aryl + alkyl gives Wurtz–Fittig, aryl + aryl gives Fittig. In this lesson: coupling with sodium in dry ether. Aryl halide + alkyl halide gives an alkyl-substituted aromatic compound (chlorobenzene + methyl chloride gives toluene); two aryl halides give a biaryl (chlorobenzene gives biphenyl). The coupling step by step, the difference table and the side products.",
+ "notes": {
+  "pdf": "notes.pdf",
+  "title": "Wurtz-Fittig vs Fittig Reaction",
+  "blurb": "wurtz–fittig reaction, fittig reaction, a simple picture of the coupling, the difference"
+ },
+ "worksheetKind": "cbse",
+ "worksheetCount": 10,
+ "dppCount": 10,
+ "tags": [
+  "Wurtz-Fittig reaction",
+  "Fittig reaction",
+  "biphenyl",
+  "toluene",
+  "sodium dry ether",
+  "coupling reaction",
+  "haloarenes"
+ ],
+ "keyPoints": [
+  "**Wurtz–Fittig**: **Aryl** + **alkyl** halide couple. Gives **alkyl-substituted benzene**.",
+  "**Example**: Chlorobenzene + **methyl chloride**. Product: **toluene**.",
+  "**Fittig**: **Two aryl** halides couple. 2 C₆H₅Cl → **biphenyl**.",
+  "**Tell them apart**: Look at the **reactants**. Side products: **R–R** and **Ar–Ar**."
+ ],
+ "sections": [
+  {
+   "h": "Wurtz–Fittig reaction",
+   "blocks": [
+    {
+     "p": "An **aryl halide and an alkyl halide** react with sodium in dry ether. The two carbon groups couple and an **alkyl-substituted aromatic compound** forms."
+    },
+    {
+     "p": "Ar–X + R–X + 2Na → Ar–R + 2NaX (dry ether)"
+    },
+    {
+     "p": "Example: C₆H₅Cl + CH₃Cl + 2Na → C₆H₅–CH₃ (toluene) + 2NaCl"
+    }
+   ]
+  },
+  {
+   "h": "Fittig reaction",
+   "blocks": [
+    {
+     "p": "**Two aryl halide** molecules couple with sodium in dry ether to give a **biaryl**."
+    },
+    {
+     "p": "2Ar–X + 2Na → Ar–Ar + 2NaX (dry ether)"
+    },
+    {
+     "p": "Example: 2C₆H₅Cl + 2Na → C₆H₅–C₆H₅ (biphenyl) + 2NaCl"
+    }
+   ]
+  },
+  {
+   "h": "A simple picture of the coupling",
+   "blocks": [
+    {
+     "p": "Each sodium atom gives an electron; the C–X bonds break and X leaves as NaX; the two carbon groups join by a new C–C bond."
+    }
+   ]
+  },
+  {
+   "h": "The difference",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "",
+       "Wurtz",
+       "Wurtz–Fittig",
+       "Fittig"
+      ],
+      "rows": [
+       [
+        "Reactants",
+        "2 alkyl halides",
+        "aryl + alkyl halide",
+        "2 aryl halides"
+       ],
+       [
+        "Product",
+        "alkane R–R",
+        "alkylbenzene Ar–R",
+        "biaryl Ar–Ar"
+       ],
+       [
+        "Reagent",
+        "Na, dry ether",
+        "",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Side products",
+   "blocks": [
+    {
+     "p": "In Wurtz–Fittig the alkyl groups can also couple with each other (R–R, e.g. ethane) and the aryl groups with each other (Ar–Ar, biphenyl), so a mixture of products is possible."
+    },
+    {
+     "list": [
+      "✗ Fittig uses an alkyl halide (no: two aryl halides).",
+      "✗ Water can be used as the solvent (no: the ether must be dry; sodium reacts with water)."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Solved question",
+   "blocks": [
+    {
+     "p": "**Q.** Which reaction gives ethylbenzene from bromobenzene? **A.** Wurtz–Fittig: C₆H₅Br + C₂H₅Br + 2Na → C₆H₅C₂H₅ + 2NaBr (dry ether)."
+    }
+   ]
+  }
+ ],
+ "simulation": {
+  "decision": "NOT_REQUIRED",
+  "reason": "The idea is a fixed sequence of steps drawn in the video and the notes; there is no continuous variable for a student to explore."
+ },
+ "related": [
+  "wurtz-reaction"
+ ],
+ "pyq": [
+  {
+   "exam": "JEE Main 2021 (26 February, Shift 2)",
+   "q": "Match List-I with List-II.**List-I:** (a) Wurtz reaction (b) Sandmeyer reaction (c) Fittig reaction (d) Gattermann reaction**List-II:** (i) 2C₆H₅Cl + 2Na → C₆H₅–C₆H₅ + 2NaCl (ether) (ii) 2CH₃CH₂Cl + 2Na → C₂H₅–C₂H₅ + 2NaCl (ether) (iii) C₆H₅N₂⁺Cl⁻ + Cu / HCl → C₆H₅Cl + N₂ (iv) C₆H₅N₂⁺Cl⁻ + CuCl / HCl → C₆H₅Cl + N₂",
+   "options": [
+    "(a)–(iii), (b)–(iv), (c)–(i), (d)–(ii)",
+    "(a)–(ii), (b)–(i), (c)–(iv), (d)–(iii)",
+    "(a)–(iii), (b)–(i), (c)–(iv), (d)–(ii)",
+    "(a)–(ii), (b)–(iv), (c)–(i), (d)–(iii)"
+   ],
+   "answer": 3,
+   "explain": "Wurtz → (ii), Sandmeyer → (iv) CuCl/HCl, Fittig → (i), Gattermann → (iii) Cu/HCl."
+  }
+ ]
+}
