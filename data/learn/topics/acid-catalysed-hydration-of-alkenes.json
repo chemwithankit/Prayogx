@@ -1,0 +1,192 @@
+{
+ "status": "ready",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Alcohols, Phenols and Ethers",
+ "video": {
+  "pending": true
+ },
+ "thumb": "thumb.jpg",
+ "id": "LEARN-C12-CHE-ALKENE-HYDRATION",
+ "slug": "acid-catalysed-hydration-of-alkenes",
+ "topic": "Acid-catalysed hydration of alkenes",
+ "title": "Acid-Catalysed Hydration of Alkenes: the 3-Step Mechanism",
+ "series": 516,
+ "studioJob": "alkene-hydration",
+ "reelId": "STUDIO-ALKENE-HYDRATION",
+ "summary": "An alkene adds water across its double bond, with an acid catalyst, to give an alcohol: propene gives propan-2-ol. In this lesson: why water alone does not react (the acid supplies H₃O⁺), the three steps (protonation to a carbocation, attack of water, deprotonation), why the H goes to the terminal carbon (the more stable 2° carbocation), why the acid is a catalyst, and the JEE twist: a 1,2-hydride shift in 3-methylbut-1-ene.",
+ "notes": {
+  "pdf": "notes.pdf",
+  "title": "Acid-Catalysed Hydration of Alkenes",
+  "blurb": "the reaction, why acid, the three steps, Markovnikov logic, the hydride shift, summary"
+ },
+ "worksheetKind": "cbse",
+ "worksheetCount": 10,
+ "dppCount": 10,
+ "tags": [
+  "hydration of alkenes",
+  "acid-catalysed hydration",
+  "propan-2-ol",
+  "carbocation",
+  "Markovnikov's rule",
+  "hydride shift",
+  "preparation of alcohols"
+ ],
+ "keyPoints": [
+  "**Alkene + H₂O** with dilute H₂SO₄ gives an **alcohol**; propene gives **propan-2-ol**.",
+  "Water is a very weak acid, so the acid supplies the electrophile **H₃O⁺**.",
+  "Three steps: **protonation** (slow, rate-determining) → **attack of water** → **deprotonation**.",
+  "H goes to the carbon with more H because that forms the **more stable carbocation** (Markovnikov).",
+  "H₃O⁺ is regenerated, so the acid is a **catalyst**; always check for a **carbocation rearrangement**."
+ ],
+ "sections": [
+  {
+   "h": "The reaction",
+   "blocks": [
+    {
+     "formula": "Alkene + H₂O —(dil. H₂SO₄, H⁺)→ Alcohol"
+    },
+    {
+     "table": {
+      "head": [
+       "Alkene",
+       "Product (major)"
+      ],
+      "rows": [
+       [
+        "CH₂=CH₂ (ethene)",
+        "CH₃CH₂OH (ethanol)"
+       ],
+       [
+        "CH₃–CH=CH₂ (propene)",
+        "CH₃–CH(OH)–CH₃ (propan-2-ol)"
+       ],
+       [
+        "(CH₃)₂C=CH₂ (2-methylpropene)",
+        "(CH₃)₃C–OH (2-methylpropan-2-ol)"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Why acid is needed",
+   "blocks": [
+    {
+     "p": "The C=C double bond needs an electrophile (H⁺) to react. Water is a very weak acid and ionises very little, so it cannot protonate the double bond. The acid supplies H⁺ as the **hydronium ion**: H₂O + H⁺ → H₃O⁺."
+    }
+   ]
+  },
+  {
+   "h": "The three steps",
+   "blocks": [
+    {
+     "list": [
+      "**Step 1, protonation** (slow, rate-determining): the π electrons attack an H of H₃O⁺; the H–O electrons go to O. A new C–H bond forms on the CH₂ carbon and the middle carbon becomes a 2° carbocation, CH₃–C⁺H–CH₃.",
+      "**Step 2, attack of water**: a lone pair on the O of water bonds to the carbocation, giving the protonated alcohol CH₃–CH(O⁺H₂)–CH₃. Always show the + on oxygen.",
+      "**Step 3, deprotonation**: a second water molecule removes H⁺, giving propan-2-ol and regenerating H₃O⁺, so the acid is a catalyst."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Markovnikov's rule: the logic",
+   "blocks": [
+    {
+     "p": "If H added to the middle carbon, a 1° carbocation (CH₃CH₂CH₂⁺) would form. The 2° carbocation is more stable (+I effect and hyperconjugation of two alkyl groups), so the reaction goes through it: H goes to the carbon that already has more hydrogen atoms, and OH to the other carbon."
+    }
+   ]
+  },
+  {
+   "h": "JEE twist: carbocation rearrangement",
+   "blocks": [
+    {
+     "p": "3-Methylbut-1-ene first gives the 2° carbocation CH₃–C⁺H–CH(CH₃)₂. A **1,2-hydride shift** (the H moves with its bonding pair) turns it into the more stable 3° carbocation CH₃–CH₂–C⁺(CH₃)₂. Water attacks there, and the major product is **2-methylbutan-2-ol**."
+    }
+   ]
+  },
+  {
+   "h": "Summary",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Point",
+       "Remember"
+      ],
+      "rows": [
+       [
+        "Electrophile",
+        "H₃O⁺ (hydronium ion)"
+       ],
+       [
+        "Steps",
+        "protonation → attack of water → deprotonation"
+       ],
+       [
+        "Rate-determining step",
+        "Step 1, carbocation formation"
+       ],
+       [
+        "Orientation",
+        "Markovnikov: via the more stable carbocation"
+       ],
+       [
+        "Catalyst",
+        "H₃O⁺ regenerated in Step 3"
+       ],
+       [
+        "JEE check",
+        "look for a 1,2-hydride or 1,2-methyl shift"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "simulation": {
+  "decision": "NOT_REQUIRED",
+  "reason": "The idea is a fixed three-step mechanism shown in the video and the notes; there is no continuous variable for a student to explore."
+ },
+ "related": [],
+ "pyq": [
+  {
+   "exam": "JEE Main 2023 (10 April, Shift 2)",
+   "q": "Incorrect method of preparation for alcohols from the following is:",
+   "options": [
+    "Reaction of ketone with RMgBr followed by hydrolysis.",
+    "Reaction of alkyl halide with aqueous NaOH.",
+    "Hydroboration-oxidation of alkene.",
+    "Ozonolysis of alkene."
+   ],
+   "answer": 3,
+   "explain": "Ozonolysis of an alkene gives aldehydes or ketones, not alcohols. The other three all give alcohols."
+  },
+  {
+   "exam": "JEE Main 2021 (31 August, Shift 1)",
+   "q": "**Assertion (A):** Treatment of bromine water with propene yields 1-bromopropan-2-ol. **Reason (R):** Attack of water on bromonium ion follows Markovnikov rule and results in 1-bromopropan-2-ol.",
+   "options": [
+    "Both (A) and (R) are true but (R) is NOT the correct explanation of (A).",
+    "(A) is false but (R) is true.",
+    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "(A) is true but (R) is false."
+   ],
+   "answer": 2,
+   "explain": "Water attacks the more substituted carbon of the bromonium ion (C-2), so OH goes to C-2 and Br stays on C-1: 1-bromopropan-2-ol. Both are true and R explains A."
+  },
+  {
+   "exam": "JEE Main 2019 (8 April, Shift 2)",
+   "q": "Which one of the following alkenes when treated with HCl yields majorly an anti-Markovnikov product?",
+   "options": [
+    "CH₃O–CH=CH₂",
+    "Cl–CH=CH₂",
+    "H₂N–CH=CH₂",
+    "F₃C–CH=CH₂"
+   ],
+   "answer": 3,
+   "explain": "–CF₃ strongly destabilises a carbocation next to it, so H⁺ adds to the carbon beside CF₃ and the + sits on the terminal carbon; Cl⁻ ends up there: F₃C–CH₂–CH₂Cl. In the others a lone pair stabilises the cation next to it."
+  }
+ ]
+}
