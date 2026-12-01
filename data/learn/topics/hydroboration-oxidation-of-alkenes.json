@@ -1,0 +1,161 @@
+{
+ "status": "ready",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Alcohols, Phenols and Ethers",
+ "video": {
+  "pending": true
+ },
+ "thumb": "thumb.jpg",
+ "id": "LEARN-C12-CHE-HYDROBORATION-OXIDATION",
+ "slug": "hydroboration-oxidation-of-alkenes",
+ "topic": "Hydroboration–oxidation of alkenes",
+ "title": "Hydroboration–Oxidation of Alkenes: Why OH Goes to the End Carbon",
+ "series": 517,
+ "studioJob": "hydroboration-oxidation",
+ "reelId": "STUDIO-HYDROBORATION-OXIDATION",
+ "summary": "Diborane, then alkaline hydrogen peroxide, turns an alkene into an alcohol with the OH on the carbon that had more hydrogen atoms: propene gives propan-1-ol. In this lesson: why boron in BH₃ is electron-hungry, the one-step addition with no carbocation, why boron goes to the CH₂ carbon (space and charge), tripropylborane, the oxidation to propan-1-ol and boric acid, the comparison with acid-catalysed hydration, and why there is no rearrangement.",
+ "notes": {
+  "pdf": "notes.pdf",
+  "title": "Hydroboration–Oxidation of Alkenes",
+  "blurb": "diborane, Step 1, why boron goes to CH₂, Step 2, the comparison, no rearrangement, summary"
+ },
+ "worksheetKind": "cbse",
+ "worksheetCount": 10,
+ "dppCount": 10,
+ "tags": [
+  "hydroboration-oxidation",
+  "diborane",
+  "anti-Markovnikov",
+  "propan-1-ol",
+  "trialkylborane",
+  "preparation of alcohols",
+  "H.C. Brown"
+ ],
+ "keyPoints": [
+  "**(i) B₂H₆ (ii) H₂O₂, NaOH** turns an alkene into an alcohol; propene gives **propan-1-ol**.",
+  "Boron in BH₃ has **six valence electrons** and an **empty p orbital**: it attracts the π electrons.",
+  "Hydroboration is **one step**: C–B and C–H form together, **no carbocation**.",
+  "Boron goes to the carbon with **more H** (less crowded; the H of B–H is δ−), and OH replaces it there.",
+  "The product looks **anti-Markovnikov**, and there is **no rearrangement**."
+ ],
+ "sections": [
+  {
+   "h": "The reaction",
+   "blocks": [
+    {
+     "formula": "Alkene —(i) B₂H₆ (ii) H₂O₂, NaOH(aq)→ Alcohol"
+    },
+    {
+     "table": {
+      "head": [
+       "Alkene",
+       "Product"
+      ],
+      "rows": [
+       [
+        "CH₃–CH=CH₂ (propene)",
+        "CH₃–CH₂–CH₂–OH (propan-1-ol)"
+       ],
+       [
+        "(CH₃)₂C=CH₂ (2-methylpropene)",
+        "(CH₃)₂CH–CH₂–OH (2-methylpropan-1-ol)"
+       ],
+       [
+        "CH₂=CH–CH(CH₃)–CH₃ (3-methylbut-1-ene)",
+        "HO–CH₂–CH₂–CH(CH₃)–CH₃ (3-methylbutan-1-ol)"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Step 1: hydroboration",
+   "blocks": [
+    {
+     "p": "Diborane acts as BH₃. The π electrons go to boron's empty orbital while one H moves from boron to the other carbon: both new bonds form together, in one step, on the same side. No carbocation forms. One BH₃ adds to three alkenes: propene gives **tripropylborane**, (CH₃CH₂CH₂)₃B."
+    },
+    {
+     "list": [
+      "**Space**: the CH₂ end is less crowded, so boron attaches there.",
+      "**Charge**: B is less electronegative than H, so the H of B–H is slightly negative and goes to the carbon that better holds δ+."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Step 2: oxidation",
+   "blocks": [
+    {
+     "formula": "(CH₃CH₂CH₂)₃B + 3H₂O₂ —(NaOH)→ 3 CH₃CH₂CH₂OH + B(OH)₃"
+    },
+    {
+     "p": "Every C–B bond becomes a C–OH bond at the same carbon. The yield is excellent."
+    }
+   ]
+  },
+  {
+   "h": "Two routes from propene",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Reagent",
+       "Product",
+       "Orientation"
+      ],
+      "rows": [
+       [
+        "H₂O, dil. H₂SO₄",
+        "propan-2-ol",
+        "Markovnikov (via a carbocation)"
+       ],
+       [
+        "(i) B₂H₆ (ii) H₂O₂, NaOH",
+        "propan-1-ol",
+        "looks anti-Markovnikov (no carbocation)"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "JEE: no carbocation means no rearrangement, so 3-methylbut-1-ene gives 3-methylbutan-1-ol directly. Hydroboration–oxidation was reported by H.C. Brown in 1959; he shared the 1979 Nobel Prize in Chemistry with G. Wittig."
+    }
+   ]
+  }
+ ],
+ "simulation": {
+  "decision": "NOT_REQUIRED",
+  "reason": "The idea is a fixed two-step reaction shown in the video and the notes; there is no continuous variable for a student to explore."
+ },
+ "related": [
+  "acid-catalysed-hydration-of-alkenes"
+ ],
+ "pyq": [
+  {
+   "exam": "JEE Main 2023 (10 April, Shift 2)",
+   "q": "Incorrect method of preparation for alcohols from the following is:",
+   "options": [
+    "Reaction of ketone with RMgBr followed by hydrolysis.",
+    "Reaction of alkyl halide with aqueous NaOH.",
+    "Hydroboration-oxidation of alkene.",
+    "Ozonolysis of alkene."
+   ],
+   "answer": 3,
+   "explain": "Ozonolysis of an alkene gives aldehydes or ketones, not alcohols. The other three all give alcohols."
+  },
+  {
+   "exam": "JEE Main 2019 (8 April, Shift 2)",
+   "q": "Which one of the following alkenes when treated with HCl yields majorly an anti-Markovnikov product?",
+   "options": [
+    "CH₃O–CH=CH₂",
+    "Cl–CH=CH₂",
+    "H₂N–CH=CH₂",
+    "F₃C–CH=CH₂"
+   ],
+   "answer": 3,
+   "explain": "–CF₃ strongly destabilises a carbocation next to it, so H⁺ adds to the carbon beside CF₃ and the + sits on the terminal carbon; Cl⁻ ends up there: F₃C–CH₂–CH₂Cl. In the others a lone pair stabilises the cation next to it."
+  }
+ ]
+}
