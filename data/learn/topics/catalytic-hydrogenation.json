@@ -1,0 +1,146 @@
+{
+ "status": "ready",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Reducing Agents Series",
+ "video": {
+  "pending": true
+ },
+ "thumb": "thumb.jpg",
+ "id": "LEARN-RAS-01-CATALYTIC-HYDROGENATION",
+ "slug": "catalytic-hydrogenation",
+ "topic": "Catalytic hydrogenation",
+ "title": "Catalytic Hydrogenation: What H₂ / Pt, Pd, Ni Reduce",
+ "series": 518,
+ "studioJob": "rs01-catalytic-reduction",
+ "reelId": "STUDIO-RS01-CATALYTIC-HYDROGENATION",
+ "summary": "Reducing Agents Series, reel 1. H₂ with a finely divided metal catalyst (Pt, Pd, Ni) reduces almost everything: alkenes and alkynes to alkanes, aldehydes and ketones to alcohols, nitro groups and nitriles to amines. Benzene and esters need harsh conditions; carboxylic acids and amides stay unchanged. Plus syn addition, the propenal selectivity point and how vanaspati ghee is made.",
+ "notes": {
+  "pdf": "notes.pdf",
+  "title": "Catalytic Hydrogenation",
+  "blurb": "conditions, syn addition, everything it reduces, special cases, unchanged groups, selectivity, vanaspati"
+ },
+ "worksheetKind": "cbse",
+ "worksheetCount": 10,
+ "dppCount": 10,
+ "tags": [
+  "catalytic hydrogenation",
+  "reducing agents",
+  "H₂/Pd",
+  "Raney nickel",
+  "syn addition",
+  "vanaspati ghee"
+ ],
+ "keyPoints": [
+  "**H₂ / Pt, Pd, Ni**: Pt and Pd work at room temperature; Ni needs higher temperature and pressure.",
+  "Both H add from the metal surface: **syn addition**.",
+  "Alkenes and alkynes → **alkanes** (an alkyne does not stop at the alkene); aldehyde → 1°, ketone → 2° alcohol.",
+  "**–NO₂ → –NH₂**, **–C≡N → –CH₂NH₂**; benzene and esters need **harsh** conditions.",
+  "**Carboxylic acids and amides** are unchanged under normal conditions."
+ ],
+ "sections": [
+  {
+   "h": "Reagent and how it works",
+   "blocks": [
+    {
+     "p": "H₂ gas is the reducing agent; a finely divided metal (Pt, Pd or Ni) is the catalyst. H₂ is adsorbed on the metal and its H–H bond breaks; the alkene is adsorbed too, and both H atoms add from the same side: **syn addition**."
+    }
+   ]
+  },
+  {
+   "h": "What it reduces",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Group",
+       "Example",
+       "Product"
+      ],
+      "rows": [
+       [
+        "Alkene",
+        "CH₂=CH₂ (ethene)",
+        "CH₃–CH₃ (ethane)"
+       ],
+       [
+        "Alkyne",
+        "HC≡CH (ethyne)",
+        "CH₃–CH₃ (ethane), not stopping at the alkene"
+       ],
+       [
+        "Aldehyde",
+        "CH₃CHO (ethanal)",
+        "CH₃CH₂OH (ethanol), 1°"
+       ],
+       [
+        "Ketone",
+        "CH₃COCH₃ (propanone)",
+        "CH₃CH(OH)CH₃ (propan-2-ol), 2°"
+       ],
+       [
+        "Nitro",
+        "C₆H₅NO₂ (nitrobenzene)",
+        "C₆H₅NH₂ (aniline)"
+       ],
+       [
+        "Nitrile",
+        "CH₃C≡N (ethanenitrile)",
+        "CH₃CH₂NH₂ (ethanamine)"
+       ],
+       [
+        "Imine, oxime",
+        "C=N–R, C=N–OH",
+        "amine"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Special cases and unchanged groups",
+   "blocks": [
+    {
+     "list": [
+      "Benzene → cyclohexane: Ni at high temperature (523–573 K) and pressure.",
+      "Ester → two alcohols: special catalyst at high temperature and pressure.",
+      "Carboxylic acids and amides: unchanged under normal conditions."
+     ]
+    },
+    {
+     "p": "JEE: with both C=C and C=O present, mild Pd hydrogenation reduces the C=C first: propenal → propanal."
+    }
+   ]
+  },
+  {
+   "h": "Real life: vanaspati ghee",
+   "blocks": [
+    {
+     "p": "The C=C bonds of vegetable oils kink their chains and keep them liquid. Hydrogenation over nickel adds H across them; the chains straighten and pack, and the oil becomes solid or semi-solid vanaspati ghee."
+    }
+   ]
+  }
+ ],
+ "simulation": {
+  "decision": "NOT_REQUIRED",
+  "reason": "The reel and notes map each functional group to its product; there is no continuous variable for a student to explore."
+ },
+ "related": [
+  "acid-catalysed-hydration-of-alkenes"
+ ],
+ "pyq": [
+  {
+   "exam": "JEE Main 2023 (31 January, Shift 2)",
+   "q": "A hydrocarbon 'X' with formula C₆H₈ uses two moles of H₂ on catalytic hydrogenation of its one mole. On ozonolysis, 'X' yields two moles of methane dicarbaldehyde. The hydrocarbon 'X' is:",
+   "options": [
+    "hexa-1,3,5-triene",
+    "1-methylcyclopenta-1,4-diene",
+    "cyclohexa-1,3-diene",
+    "cyclohexa-1,4-diene"
+   ],
+   "answer": 3,
+   "explain": "Two C=C bonds take up 2 H₂; ozonolysis of cyclohexa-1,4-diene cuts both and gives 2 OHC–CH₂–CHO (methane dicarbaldehyde)."
+  }
+ ]
+}
