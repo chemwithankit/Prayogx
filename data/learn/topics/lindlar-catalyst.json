@@ -1,0 +1,135 @@
+{
+ "status": "ready",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Reducing Agents Series",
+ "video": {
+  "pending": true
+ },
+ "thumb": "thumb.jpg",
+ "id": "LEARN-RAS-02-LINDLAR-CATALYST",
+ "slug": "lindlar-catalyst",
+ "topic": "Lindlar catalyst",
+ "title": "Lindlar Catalyst: Alkyne → cis-Alkene, and Why It Stops",
+ "series": 519,
+ "studioJob": "rs02-lindlar-catalyst",
+ "reelId": "STUDIO-RS02-LINDLAR-CATALYST",
+ "summary": "Reducing Agents Series, reel 2. Lindlar's catalyst is poisoned palladium (Pd on CaCO₃ with lead acetate and quinoline). With H₂ it reduces an alkyne only to the alkene, and gives the cis-alkene because both H atoms add from the same side. The poison lowers the activity, so the alkene is not reduced further; ordinary Pt, Pd or Ni would go all the way to the alkane.",
+ "notes": {
+  "pdf": "notes.pdf",
+  "title": "Lindlar Catalyst",
+  "blurb": "composition, the reaction, why cis, why it stops, comparison with Pd and Na / liq. NH₃"
+ },
+ "worksheetKind": "cbse",
+ "worksheetCount": 10,
+ "dppCount": 10,
+ "tags": [
+  "Lindlar catalyst",
+  "poisoned catalyst",
+  "alkyne to cis-alkene",
+  "syn addition",
+  "selective reduction"
+ ],
+ "keyPoints": [
+  "**Lindlar's catalyst** = Pd on CaCO₃ (or BaSO₄) poisoned with **lead acetate and quinoline**.",
+  "With H₂ it reduces an **alkyne → cis-alkene**.",
+  "Both H add from the catalyst surface, **same side**: so the product is **cis**.",
+  "The **poison lowers activity**, so the alkene is not reduced further.",
+  "Compare: H₂ / Pt, Pd, Ni → **alkane**; Na / liq. NH₃ → **trans-alkene**."
+ ],
+ "sections": [
+  {
+   "h": "The reagent",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Part",
+       "Role"
+      ],
+      "rows": [
+       [
+        "Pd on CaCO₃ (or BaSO₄)",
+        "catalyst metal on a support"
+       ],
+       [
+        "Pb(OAc)₂, lead acetate",
+        "poison"
+       ],
+       [
+        "quinoline",
+        "poison"
+       ],
+       [
+        "H₂",
+        "reducing agent"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Reaction and why cis",
+   "blocks": [
+    {
+     "formula": "R–C≡C–R′ + H₂ —(Lindlar)→ cis R–CH=CH–R′"
+    },
+    {
+     "p": "The alkyne and H₂ are adsorbed on the catalyst; the H–H bond breaks and both H atoms add from the surface side, so they end up on the same side of the new double bond. But-2-yne gives **cis-but-2-ene**."
+    }
+   ]
+  },
+  {
+   "h": "Why it stops, and the comparison",
+   "blocks": [
+    {
+     "p": "The poisoned catalyst has deliberately lowered activity, so the alkene formed is not hydrogenated further."
+    },
+    {
+     "table": {
+      "head": [
+       "Reagent",
+       "Alkyne gives"
+      ],
+      "rows": [
+       [
+        "H₂ / Pt, Pd, Ni",
+        "alkane"
+       ],
+       [
+        "H₂ / Lindlar",
+        "cis-alkene"
+       ],
+       [
+        "Na / liq. NH₃",
+        "trans-alkene"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "simulation": {
+  "decision": "NOT_REQUIRED",
+  "reason": "A single selective reaction shown in the video and notes; no continuous variable to explore."
+ },
+ "related": [
+  "catalytic-hydrogenation"
+ ],
+ "pyq": [
+  {
+   "exam": "JEE Main 2023 (31 January, Shift 1)",
+   "q": "Choose the correct set of reagents for the following conversion: trans(Ph–CH=CH–CH₃) → cis(Ph–CH=CH–CH₃)",
+   "options": [
+    "Br₂, alc. KOH, NaNH₂, Na (liq. NH₃)",
+    "Br₂, alc. KOH, NaNH₂, H₂ Lindlar catalyst",
+    "Br₂, aq. KOH, NaNH₂, H₂ Lindlar catalyst",
+    "Br₂, aq. KOH, NaNH₂, Na (liq. NH₃)"
+   ],
+   "answer": 1,
+   "explain": "Br₂ gives the dibromide; alc. KOH then NaNH₂ eliminate twice to the alkyne; H₂ / Lindlar gives the cis-alkene. aq. KOH would substitute; Na / liq. NH₃ would give the trans-alkene."
+  }
+ ]
+}
