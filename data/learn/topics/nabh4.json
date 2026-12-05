@@ -1,0 +1,172 @@
+{
+ "status": "ready",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Reducing Agents Series",
+ "video": {
+  "pending": true
+ },
+ "thumb": "thumb.jpg",
+ "id": "LEARN-RAS-04-NABH4",
+ "slug": "nabh4",
+ "topic": "NaBH4 (sodium borohydride)",
+ "title": "NaBH₄: What It Reduces and What It Leaves",
+ "series": 521,
+ "studioJob": "rs04-nabh4",
+ "reelId": "STUDIO-RS04-NABH4",
+ "summary": "Reducing Agents Series, reel 4. Sodium borohydride delivers hydride ions (H⁻) like LiAlH₄, but it is milder and works in water, methanol or ethanol. It reduces aldehydes and ketones to alcohols (also acid chlorides, and imines to amines) and leaves esters, acids, amides, nitriles, nitro groups and isolated C=C untouched. That selectivity is its strength.",
+ "notes": {
+  "pdf": "notes.pdf",
+  "title": "NaBH₄ (Sodium Borohydride)",
+  "blurb": "reagent, why it is mild, mechanism, what it reduces, what it leaves, selectivity, LiAlH₄ vs NaBH₄"
+ },
+ "worksheetKind": "cbse",
+ "worksheetCount": 10,
+ "dppCount": 10,
+ "tags": [
+  "NaBH4",
+  "sodium borohydride",
+  "hydride reduction",
+  "selective reduction",
+  "LiAlH4 vs NaBH4"
+ ],
+ "keyPoints": [
+  "**NaBH₄** = Na⁺ BH₄⁻: four **H⁻** per BH₄⁻; used in **water, methanol or ethanol**.",
+  "Milder than LiAlH₄: **B–H is less polar** (Al 1.61 < B 2.04 < H 2.20).",
+  "Reduces **aldehydes → 1°**, **ketones → 2° alcohols**; also acid chlorides, and imines → amines.",
+  "Leaves **esters, acids, amides, nitriles, nitro** and isolated C=C untouched.",
+  "Ketone + ester: **only the ketone** is reduced (ethyl acetoacetate → ethyl 3-hydroxybutanoate)."
+ ],
+ "sections": [
+  {
+   "h": "The reagent and why it is mild",
+   "blocks": [
+    {
+     "p": "In Na⁺ BH₄⁻ each of the four H acts as a hydride ion, H⁻, as in LiAlH₄. Unlike LiAlH₄, NaBH₄ can be used in water, methanol or ethanol, and the solvent supplies the H⁺. B is more electronegative than Al, so the B–H bond is less polar and releases H⁻ less easily: a gentler, more selective reagent."
+    }
+   ]
+  },
+  {
+   "h": "Mechanism",
+   "blocks": [
+    {
+     "list": [
+      "H⁻ attacks the δ+ carbonyl carbon.",
+      "The C=O π electrons move onto O: an alkoxide (O⁻).",
+      "The O⁻ takes H⁺ from the solvent: the alcohol."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What it reduces and what it leaves",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Group",
+       "With NaBH₄"
+      ],
+      "rows": [
+       [
+        "Aldehyde",
+        "1° alcohol"
+       ],
+       [
+        "Ketone",
+        "2° alcohol"
+       ],
+       [
+        "Acid chloride",
+        "1° alcohol"
+       ],
+       [
+        "Imine",
+        "amine"
+       ],
+       [
+        "Ester",
+        "unchanged"
+       ],
+       [
+        "Carboxylic acid",
+        "unchanged"
+       ],
+       [
+        "Amide",
+        "unchanged"
+       ],
+       [
+        "Nitrile",
+        "unchanged"
+       ],
+       [
+        "Nitro",
+        "unchanged"
+       ],
+       [
+        "Isolated C=C",
+        "unchanged"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Selectivity, and LiAlH₄ vs NaBH₄",
+   "blocks": [
+    {
+     "p": "Ethyl acetoacetate, CH₃COCH₂COOC₂H₅: NaBH₄ reduces only the ketone, giving CH₃CH(OH)CH₂COOC₂H₅; LiAlH₄ would reduce both groups, giving butane-1,3-diol and ethanol. LiAlH₄ is strong (dry ether, then H₃O⁺); NaBH₄ is mild (protic solvents) and touches only aldehydes and ketones among the common carbonyl groups."
+    }
+   ]
+  }
+ ],
+ "simulation": {
+  "decision": "NOT_REQUIRED",
+  "reason": "A reagent's scope, shown group by group in the video and notes; no continuous variable to explore."
+ },
+ "related": [
+  "lialh4",
+  "lindlar-catalyst",
+  "catalytic-hydrogenation"
+ ],
+ "pyq": [
+  {
+   "exam": "JEE Main 2020 (8 January, Shift 1)",
+   "q": "The most suitable reagent for converting a compound carrying –CONH₂, –COCH₃, –C≡N and –CO₂H groups into the one in which only –CO₂H has become –CH₂OH is:",
+   "options": [
+    "B₂H₆",
+    "NaBH₄",
+    "LiAlH₄",
+    "H₂ / Pd"
+   ],
+   "answer": 0,
+   "explain": "Diborane reduces –COOH selectively; NaBH₄ cannot reduce acids, and LiAlH₄ or H₂/Pd would attack the other groups."
+  },
+  {
+   "exam": "JEE Main 2021 (24 February, Shift 2)",
+   "q": "Carvone is converted into the hydrocarbon in which C=O has become CH₂ and both C=C remain. Which reagent is suitable?",
+   "options": [
+    "Red P + Cl₂",
+    "NaBH₄",
+    "NH₂–NH₂ / C₂H₅O⁻Na⁺",
+    "Ni / H₂"
+   ],
+   "answer": 2,
+   "explain": "Wolff–Kishner turns C=O into CH₂ and leaves C=C; NaBH₄ stops at the alcohol."
+  },
+  {
+   "exam": "JEE Main 2022 (26 June, Shift 2)",
+   "q": "The reagent which converts benzoic acid to benzaldehyde in one step is:",
+   "options": [
+    "LiAlH₄",
+    "KMnO₄",
+    "MnO",
+    "NaBH₄"
+   ],
+   "answer": 2,
+   "explain": "Benzoic acid with HCOOH over MnO at 573 K gives benzaldehyde; NaBH₄ does not reduce acids and LiAlH₄ goes on to the alcohol."
+  }
+ ]
+}
