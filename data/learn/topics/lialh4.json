@@ -1,0 +1,171 @@
+{
+ "status": "ready",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Reducing Agents Series",
+ "video": {
+  "pending": true
+ },
+ "thumb": "thumb.jpg",
+ "id": "LEARN-RAS-03-LIALH4",
+ "slug": "lialh4",
+ "topic": "LiAlH4 (lithium aluminium hydride)",
+ "title": "LiAlH₄: What It Reduces and What It Doesn't",
+ "series": 520,
+ "studioJob": "rs03-lialh4",
+ "reelId": "STUDIO-RS03-LIALH4",
+ "summary": "Reducing Agents Series, reel 3. Lithium aluminium hydride delivers hydride ions (H⁻). In dry ether, then H₃O⁺, it reduces aldehydes and ketones to alcohols, acids and esters to 1° alcohols, amides, nitriles and aliphatic nitro groups to amines; aromatic nitro gives an azo compound. It leaves isolated C=C and C≡C untouched, because there is no polar bond for H⁻ to attack.",
+ "notes": {
+  "pdf": "notes.pdf",
+  "title": "LiAlH₄ (Lithium Aluminium Hydride)",
+  "blurb": "reagent, why it is strong, mechanism, what it reduces, what it leaves, NCERT point"
+ },
+ "worksheetKind": "cbse",
+ "worksheetCount": 10,
+ "dppCount": 10,
+ "tags": [
+  "LiAlH4",
+  "lithium aluminium hydride",
+  "hydride reduction",
+  "amide to amine",
+  "ester reduction"
+ ],
+ "keyPoints": [
+  "**LiAlH₄** = Li⁺ AlH₄⁻: four **H⁻** per AlH₄⁻; (i) dry ether, (ii) H₃O⁺.",
+  "Reacts **violently with water** (H₂), so water only after the reaction.",
+  "Stronger than NaBH₄: **Al–H is more polar** (Al 1.61 < B 2.04 < H 2.20).",
+  "Reduces C=O groups (acids and esters too), and **amides → amines**, nitriles → 1° amines.",
+  "Leaves **isolated C=C and C≡C** untouched; **Ar–NO₂ → azo compound**."
+ ],
+ "sections": [
+  {
+   "h": "The reagent and why it is strong",
+   "blocks": [
+    {
+     "p": "In Li⁺ AlH₄⁻ each of the four H acts as a hydride ion, H⁻. It is used in dry ether (or THF) and the product is freed with H₃O⁺ afterwards, because LiAlH₄ + 4H₂O → LiOH + Al(OH)₃ + 4H₂. Al is less electronegative than B, so the Al–H bond is more polar and gives up H⁻ more easily than B–H."
+    }
+   ]
+  },
+  {
+   "h": "Mechanism",
+   "blocks": [
+    {
+     "list": [
+      "H⁻ attacks the δ+ carbonyl carbon.",
+      "The C=O π electrons move onto O: an alkoxide (O⁻).",
+      "H₃O⁺ protonates O⁻: the alcohol. One LiAlH₄ can do this four times."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "What it reduces",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Group",
+       "Product"
+      ],
+      "rows": [
+       [
+        "Aldehyde",
+        "1° alcohol"
+       ],
+       [
+        "Ketone",
+        "2° alcohol"
+       ],
+       [
+        "Carboxylic acid",
+        "1° alcohol"
+       ],
+       [
+        "Ester",
+        "two alcohols"
+       ],
+       [
+        "Amide",
+        "amine (C=O → CH₂)"
+       ],
+       [
+        "Nitrile",
+        "1° amine"
+       ],
+       [
+        "Aliphatic nitro",
+        "amine"
+       ],
+       [
+        "Aromatic nitro",
+        "azo compound"
+       ],
+       [
+        "Epoxide",
+        "alcohol (H⁻ at the less hindered C)"
+       ],
+       [
+        "Alkyl halide",
+        "alkane"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "What it leaves alone, and the NCERT point",
+   "blocks": [
+    {
+     "p": "Isolated C=C and C≡C are not reduced: CH₂=CH–CH₂–CHO → CH₂=CH–CH₂–CH₂OH. LiAlH₄ reduces acids very well but is expensive, so industry converts acids to esters and hydrogenates them with H₂ and a catalyst."
+    }
+   ]
+  }
+ ],
+ "simulation": {
+  "decision": "NOT_REQUIRED",
+  "reason": "A reagent's scope, shown group by group in the video and notes; no continuous variable to explore."
+ },
+ "related": [
+  "lindlar-catalyst",
+  "catalytic-hydrogenation"
+ ],
+ "pyq": [
+  {
+   "exam": "JEE Main 2019 (9 April, Shift 1)",
+   "q": "The major product of the following reaction is: CH₃CH=CHCO₂CH₃ —LiAlH₄→",
+   "options": [
+    "CH₃CH₂CH₂CO₂CH₃",
+    "CH₃CH=CHCH₂OH",
+    "CH₃CH₂CH₂CH₂OH",
+    "CH₃CH₂CH₂CHO"
+   ],
+   "answer": 1,
+   "explain": "H⁻ reduces the ester's polar C=O to the 1° alcohol; the non-polar C=C stays: but-2-en-1-ol."
+  },
+  {
+   "exam": "JEE Main 2020 (5 September, Shift 1)",
+   "q": "The most appropriate reagent for conversion of C₂H₅CN into CH₃CH₂CH₂NH₂ is:",
+   "options": [
+    "NaBH₄",
+    "CaH₂",
+    "LiAlH₄",
+    "Na(CN)BH₃"
+   ],
+   "answer": 2,
+   "explain": "LiAlH₄ reduces the nitrile C≡N to CH₂NH₂, giving the 1° amine."
+  },
+  {
+   "exam": "JEE Main 2019 (10 April, Shift 2)",
+   "q": "Which of the following is not a correct method of the preparation of benzylamine from cyanobenzene?",
+   "options": [
+    "H₂ / Ni",
+    "(i) HCl / H₂O (ii) NaBH₄",
+    "(i) SnCl₂ + HCl (gas) (ii) NaBH₄",
+    "(i) LiAlH₄ (ii) H₃O⁺"
+   ],
+   "answer": 1,
+   "explain": "Hydrolysis gives benzoic acid, which NaBH₄ cannot turn into the amine; the other three reduce C≡N to CH₂NH₂ (or the aldimine to the amine)."
+  }
+ ]
+}
