@@ -1,0 +1,266 @@
+{
+ "status": "ready",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Reducing Agents Series",
+ "video": {
+  "pending": true
+ },
+ "thumb": "thumb.jpg",
+ "id": "LEARN-RAS-07-STEPHEN",
+ "slug": "stephen-reduction",
+ "topic": "Stephen reduction",
+ "title": "Stephen Reduction: Nitrile to Aldehyde",
+ "series": 524,
+ "studioJob": "rs07-stephen",
+ "reelId": "STUDIO-RS07-STEPHEN",
+ "summary": "Reducing Agents Series, reel 7. In Stephen reduction a nitrile is reduced by tin(II) chloride and HCl to the imine, whose salt separates out of the ether so it is not reduced further. Warm water (H₃O⁺) then hydrolyses the imine to the aldehyde and NH₄Cl. The carbon count does not change, and no carboxylic acid forms because the hydrolysis oxidises nothing.",
+ "notes": {
+  "pdf": "notes.pdf",
+  "title": "Stephen Reduction",
+  "blurb": "the two steps, who reduces, why it stops at the imine, the hydrolysis mechanism with curved arrows, why no acid, one nitrile with many reagents, aldehyde name reactions, examples"
+ },
+ "worksheetKind": "cbse",
+ "worksheetCount": 10,
+ "dppCount": 16,
+ "tags": [
+  "Stephen reduction",
+  "nitrile to aldehyde",
+  "SnCl₂, HCl",
+  "imine hydrolysis",
+  "aldehyde preparation",
+  "name reactions"
+ ],
+ "keyPoints": [
+  "Nitrile + **SnCl₂, HCl** → **imine** (R–CH=NH), then **H₃O⁺** → **aldehyde** + NH₄Cl.",
+  "**SnCl₂** is the reducing agent: Sn²⁺ → Sn⁴⁺ + 2e⁻; HCl gives the 2 H⁺.",
+  "The **imine salt separates out** of the ether, so it is **not reduced to the amine**: that is the brake.",
+  "H₃O⁺ only **swaps N for O**; it oxidises nothing, so **no carboxylic acid** forms.",
+  "**–C≡N → Stephen** (or DIBAL-H); –COCl → Rosenmund. The carbon count does not change."
+ ],
+ "sections": [
+  {
+   "h": "The reaction",
+   "blocks": [
+    {
+     "img": "img/reaction.png",
+     "alt": "A nitrile with SnCl2 and HCl gives an imine, which H3O+ hydrolyses to an aldehyde plus NH4Cl; the broken π bond is red, the new bonds green",
+     "caption": "R–C≡N → R–CH=NH → R–CHO"
+    },
+    {
+     "p": "Step 1 is the reduction: C≡N gains two H and becomes C=N (the aldimine, R–CH=NH). Step 2 is a hydrolysis: water replaces =NH by =O."
+    },
+    {
+     "img": "img/ncert.png",
+     "alt": "Benzonitrile with SnCl2 and HCl gives the imine, which H3O+ turns into benzaldehyde",
+     "caption": "NCERT: benzonitrile → benzaldehyde"
+    }
+   ]
+  },
+  {
+   "h": "Who reduces: SnCl₂ (with HCl)",
+   "blocks": [
+    {
+     "p": "Sn²⁺ → Sn⁴⁺ + 2e⁻: tin(II) chloride is the reducing agent (it is itself oxidised). HCl supplies the 2 H⁺. Two electrons + two protons = two H atoms added across one π bond of C≡N."
+    },
+    {
+     "p": "Overall: R–C≡N + SnCl₂ + 2 HCl → R–CH=NH + SnCl₄; then R–CH=NH + H₂O + HCl → R–CHO + NH₄Cl."
+    }
+   ]
+  },
+  {
+   "h": "Why it stops at the imine (the brake)",
+   "blocks": [
+    {
+     "p": "The reaction is run in dry ether saturated with HCl gas. The imine forms a salt with HCl and SnCl₄ (aldimine stannichloride, (R–CH=NH·HCl)₂SnCl₄), which is insoluble and separates out as a solid. Out of the solution, it cannot meet more reducing agent, so it is not reduced further to the amine R–CH₂–NH₂. Only afterwards is the salt warmed with water to hydrolyse it."
+    }
+   ]
+  },
+  {
+   "h": "The hydrolysis step, with curved arrows",
+   "blocks": [
+    {
+     "p": "The same mechanism works for every imine hydrolysis (it is the reverse of imine formation from an aldehyde and NH₃)."
+    },
+    {
+     "img": "img/step-1.png",
+     "alt": "The lone pair on the imine N picks up H+",
+     "caption": "Step 1: H⁺ adds to N, giving the iminium ion."
+    },
+    {
+     "img": "img/step-2.png",
+     "alt": "A lone pair on water attacks the iminium carbon; the C=N π electrons move onto N",
+     "caption": "Step 2: water attacks the carbon."
+    },
+    {
+     "img": "img/step-3.png",
+     "alt": "An H+ moves from the O+ to the N lone pair",
+     "caption": "Step 3: proton shift from O to N (–NH₃⁺)."
+    },
+    {
+     "img": "img/step-4.png",
+     "alt": "A lone pair on O forms C=O as the C–N bond breaks and NH3 leaves",
+     "caption": "Step 4: NH₃ leaves (it ends up as NH₄⁺)."
+    },
+    {
+     "img": "img/step-5.png",
+     "alt": "The protonated carbonyl loses H+ to give the aldehyde",
+     "caption": "Step 5: loss of H⁺ gives the aldehyde."
+    }
+   ]
+  },
+  {
+   "h": "Why no carboxylic acid?",
+   "blocks": [
+    {
+     "p": "H₃O⁺ in step 2 is not an oxidant; it only swaps N for O, so the carbon stays at the aldehyde level. A nitrile gives a carboxylic acid only by complete hydrolysis (H₃O⁺ or OH⁻, heat, no SnCl₂), and the amide on mild hydrolysis."
+    }
+   ]
+  },
+  {
+   "h": "One nitrile, many reagents",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Reagent on R–C≡N",
+       "Product"
+      ],
+      "rows": [
+       [
+        "(i) SnCl₂, HCl (ii) H₃O⁺ (Stephen)",
+        "aldehyde"
+       ],
+       [
+        "(i) DIBAL-H (ii) H₂O",
+        "aldehyde"
+       ],
+       [
+        "LiAlH₄, then H₃O⁺, or H₂ / Ni, or Na(Hg) / C₂H₅OH",
+        "1° amine"
+       ],
+       [
+        "H₃O⁺ (or OH⁻), heat",
+        "carboxylic acid (hydrolysis, not a reduction)"
+       ],
+       [
+        "H⁺ / H₂O, mild",
+        "amide (partial hydrolysis)"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Name reactions that give aldehydes",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Name",
+       "Starting compound",
+       "Reagent"
+      ],
+      "rows": [
+       [
+        "Stephen",
+        "nitrile",
+        "SnCl₂, HCl, then H₃O⁺"
+       ],
+       [
+        "Rosenmund",
+        "acid chloride",
+        "H₂, Pd–BaSO₄"
+       ],
+       [
+        "Gattermann–Koch",
+        "benzene",
+        "CO, HCl, anhyd. AlCl₃ / CuCl"
+       ],
+       [
+        "Etard (an oxidation)",
+        "toluene",
+        "CrO₂Cl₂, CS₂, then H₃O⁺"
+       ],
+       [
+        "DIBAL-H",
+        "ester or nitrile",
+        "(i) DIBAL-H (ii) H₂O"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Shortcut: –COCl → Rosenmund; –C≡N → Stephen (or DIBAL-H); bare benzene ring → Gattermann–Koch; –CH₃ on a ring → Etard."
+    }
+   ]
+  },
+  {
+   "h": "Examples",
+   "blocks": [
+    {
+     "img": "img/ex-ethanal.png",
+     "alt": "Ethanenitrile to ethanal",
+     "caption": "Ethanenitrile → ethanal"
+    },
+    {
+     "img": "img/ex-propanal.png",
+     "alt": "Propanenitrile to propanal",
+     "caption": "Propanenitrile → propanal"
+    },
+    {
+     "img": "img/ex-butanal.png",
+     "alt": "Butanenitrile to butanal",
+     "caption": "Butanenitrile → butanal"
+    },
+    {
+     "img": "img/ex-methylbenzaldehyde.png",
+     "alt": "4-Methylbenzonitrile to 4-methylbenzaldehyde",
+     "caption": "4-Methylbenzonitrile → 4-methylbenzaldehyde"
+    },
+    {
+     "img": "img/ex-cyclohexyl.png",
+     "alt": "Cyclohexanecarbonitrile to cyclohexanecarbaldehyde",
+     "caption": "Cyclohexanecarbonitrile → cyclohexanecarbaldehyde"
+    }
+   ]
+  }
+ ],
+ "simulation": {
+  "decision": "NOT_REQUIRED",
+  "reason": "A named reaction's reagent, bond change, brake and hydrolysis, drawn in the video and notes; no continuous variable to explore."
+ },
+ "related": [
+  "rosenmund-reduction",
+  "dibal-h",
+  "lialh4",
+  "nabh4"
+ ],
+ "pyq": [
+  {
+   "exam": "JEE Main 2020 (6 September, Shift 2)",
+   "q": "The correct match between Item I (starting material) and Item II (reagent) for the preparation of benzaldehyde is: Item I: (I) benzene, (II) benzonitrile, (III) benzoyl chloride. Item II: (P) HCl and SnCl₂, H₃O⁺; (Q) H₂, Pd–BaSO₄, S and quinoline; (R) CO, HCl and AlCl₃.",
+   "options": [
+    "(I)–(Q), (II)–(R), (III)–(P)",
+    "(I)–(P), (II)–(Q), (III)–(R)",
+    "(I)–(R), (II)–(P), (III)–(Q)",
+    "(I)–(R), (II)–(Q), (III)–(P)"
+   ],
+   "answer": 2,
+   "explain": "Benzene needs CO, HCl, AlCl₃ (Gattermann–Koch, R); benzonitrile needs SnCl₂, HCl then H₃O⁺ (Stephen, P); benzoyl chloride needs H₂ over poisoned Pd–BaSO₄ (Rosenmund, Q)."
+  },
+  {
+   "exam": "JEE Main 2025 (2 April, Shift 2)",
+   "q": "Which reaction(s) give a carboxylic acid as the major product? (A) R–C≡N with H⁺/H₂O, mild; (B) R–MgX with (i) CO₂ (ii) H₃O⁺; (C) R–C≡N with (i) SnCl₂/HCl (ii) H₃O⁺; (D) R–CH₂–OH with PCC; (E) benzoyl chloride with (i) H₂, Pd–BaSO₄ (ii) Br₂ water.",
+   "options": [
+    "A and D only",
+    "A, B and E only",
+    "B, C and E only",
+    "B and E only"
+   ],
+   "answer": 3,
+   "explain": "(A) mild hydrolysis stops at the amide; (C) Stephen gives the aldehyde; (D) PCC stops at the aldehyde. (B) Grignard + CO₂ gives the acid, and (E) Rosenmund gives benzaldehyde, which bromine water oxidises to benzoic acid."
+  }
+ ]
+}
