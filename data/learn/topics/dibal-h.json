@@ -1,0 +1,237 @@
+{
+ "status": "ready",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Reducing Agents Series",
+ "video": {
+  "pending": true
+ },
+ "thumb": "thumb.jpg",
+ "id": "LEARN-RAS-05-DIBAL-H",
+ "slug": "dibal-h",
+ "topic": "DIBAL-H (diisobutylaluminium hydride)",
+ "title": "DIBAL-H: The Reagent That Stops at the Aldehyde",
+ "series": 522,
+ "studioJob": "rs05-dibal-h",
+ "reelId": "STUDIO-RS05-DIBAL-H",
+ "summary": "Reducing Agents Series, reel 5. DIBAL-H, (i-Bu)₂AlH, carries only one hydride and has a vacant orbital on aluminium. With one equivalent at −78 °C it reduces esters to aldehydes, nitriles to aldehydes (not amines) and lactones to hydroxy-aldehydes, because the tetrahedral O–Al intermediate stays intact until water is added. Aldehydes and ketones still go on to alcohols, and excess or warm DIBAL-H takes esters all the way to alcohols.",
+ "notes": {
+  "pdf": "notes.pdf",
+  "title": "DIBAL-H (Diisobutylaluminium Hydride)",
+  "blurb": "reagent, curved-arrow mechanisms (ester and nitrile → aldehyde), the −78 °C brake, lactones, what it does, examples, LiAlH₄ vs DIBAL-H"
+ },
+ "worksheetKind": "cbse",
+ "worksheetCount": 10,
+ "dppCount": 16,
+ "tags": [
+  "DIBAL-H",
+  "diisobutylaluminium hydride",
+  "ester to aldehyde",
+  "nitrile to aldehyde",
+  "partial reduction",
+  "LiAlH4 vs DIBAL-H"
+ ],
+ "keyPoints": [
+  "**DIBAL-H** = (i-Bu)₂AlH: a neutral molecule with **only one H⁻** and a **vacant orbital on Al**.",
+  "Ester + **1 eq DIBAL-H at −78 °C**, then H₂O → **aldehyde** + alcohol.",
+  "Nitrile + DIBAL-H, then H₂O → **aldehyde** (via the imine–Al salt), not the amine.",
+  "Lactone → **hydroxy-aldehyde** (the ring opens).",
+  "Aldehydes and ketones → **alcohols**; excess or warm DIBAL-H takes an ester to the **1° alcohol**."
+ ],
+ "sections": [
+  {
+   "h": "The reagent",
+   "blocks": [
+    {
+     "img": "img/reagent.png",
+     "alt": "Full structure of DIBAL-H and its short form (i-Bu)2Al–H",
+     "caption": "DIBAL-H: full structure and short form (iBu = isobutyl)"
+    },
+    {
+     "p": "DIBAL-H has one aluminium, two bulky isobutyl groups and only one Al–H. It is a neutral molecule, not an ion like AlH₄⁻ or BH₄⁻, and aluminium has a vacant orbital, so it is a Lewis acid. It is used in dry toluene, hexane or CH₂Cl₂ and the reaction is finished with water or dilute acid."
+    }
+   ]
+  },
+  {
+   "h": "Mechanism: ester → aldehyde",
+   "blocks": [
+    {
+     "img": "img/mech-ester-1.png",
+     "alt": "Curved arrow from a carbonyl oxygen lone pair of ethyl ethanoate to aluminium of DIBAL-H, giving the Lewis acid–base complex",
+     "caption": "Step 1: the carbonyl O lone pair goes into the vacant orbital of Al."
+    },
+    {
+     "img": "img/mech-ester-2.png",
+     "alt": "Curved arrows: the Al–H bond pair moves to the carbonyl carbon and the C=O pi pair moves onto oxygen, giving the tetrahedral intermediate",
+     "caption": "Step 2: one H⁻ moves to the carbonyl C; the C=O π pair goes onto O."
+    },
+    {
+     "p": "Step 3, the brake: at −78 °C the tetrahedral O–Al intermediate is stable. It does not throw out the –OEt group, so no C=O forms while DIBAL-H is present and a second H⁻ cannot add."
+    },
+    {
+     "img": "img/mech-ester-4.png",
+     "alt": "Work-up: the intermediate gives a hemiacetal, which collapses to ethanal and ethanol",
+     "caption": "Step 4: water gives a hemiacetal, which collapses to ethanal + ethanol."
+    },
+    {
+     "img": "img/mech-ester-warm.png",
+     "alt": "When warm, the intermediate collapses while DIBAL-H is present; the aldehyde is reduced again to ethanol",
+     "caption": "If warm or excess DIBAL-H: the brake fails and the product is the alcohol."
+    }
+   ]
+  },
+  {
+   "h": "Mechanism: nitrile → aldehyde",
+   "blocks": [
+    {
+     "img": "img/mech-nitrile-1.png",
+     "alt": "Curved arrow from the nitrogen lone pair of ethanenitrile to aluminium of DIBAL-H",
+     "caption": "Step 1: the N lone pair goes to Al."
+    },
+    {
+     "img": "img/mech-nitrile-2.png",
+     "alt": "Hydride moves from aluminium to the nitrile carbon and the C≡N pi pair moves to nitrogen, giving the imine–aluminium salt",
+     "caption": "Step 2: one H⁻ is added; the reaction stops at the imine–Al salt."
+    },
+    {
+     "img": "img/mech-nitrile-3.png",
+     "alt": "Work-up: the imine–aluminium salt gives the imine, which hydrolyses to ethanal and ammonia",
+     "caption": "Step 3: water and H₃O⁺ turn the imine into the aldehyde."
+    }
+   ]
+  },
+  {
+   "h": "Lactones",
+   "blocks": [
+    {
+     "img": "img/lactone.png",
+     "alt": "gamma-Butyrolactone reduced by DIBAL-H to the lactol, in equilibrium with 4-hydroxybutanal",
+     "caption": "γ-Butyrolactone → lactol ⇌ 4-hydroxybutanal"
+    },
+    {
+     "p": "The ring C=O is reduced only to the aldehyde level, so the ring opens: –OH at one end and –CHO at the other. The cyclic lactol and the open hydroxy-aldehyde are in equilibrium; JEE answers show the open form."
+    }
+   ]
+  },
+  {
+   "h": "What DIBAL-H does",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Starting group",
+       "Conditions",
+       "Product"
+      ],
+      "rows": [
+       [
+        "Ester",
+        "1 eq, −78 °C, then H₂O",
+        "aldehyde + R′OH"
+       ],
+       [
+        "Lactone",
+        "1 eq, −78 °C, then H₂O",
+        "hydroxy-aldehyde"
+       ],
+       [
+        "Nitrile",
+        "(i) DIBAL-H (ii) H₂O",
+        "aldehyde"
+       ],
+       [
+        "Aldehyde / ketone",
+        "DIBAL-H, then H₂O",
+        "1° / 2° alcohol"
+       ],
+       [
+        "α,β-Unsaturated ester",
+        "2 eq, then H₂O",
+        "allylic alcohol (C=C kept)"
+       ],
+       [
+        "Ester, excess or warm",
+        "—",
+        "1° alcohol"
+       ],
+       [
+        "Isolated C=C",
+        "—",
+        "unchanged"
+       ]
+      ]
+     }
+    },
+    {
+     "img": "img/ex-ester.png",
+     "alt": "Ethyl ethanoate reduced by DIBAL-H at −78 °C to ethanal and ethanol",
+     "caption": "Ethyl ethanoate → ethanal + ethanol"
+    },
+    {
+     "img": "img/ex-nitrile-ncert.png",
+     "alt": "NCERT example: hex-4-enenitrile reduced by DIBAL-H to hex-4-enal, the C=C is not reduced",
+     "caption": "NCERT: hex-4-enenitrile → hex-4-enal (C=C safe)"
+    },
+    {
+     "img": "img/ex-unsat-ester.png",
+     "alt": "Ethyl but-2-enoate with two equivalents of DIBAL-H gives but-2-en-1-ol",
+     "caption": "Ethyl but-2-enoate → but-2-en-1-ol (allylic alcohol)"
+    }
+   ]
+  },
+  {
+   "h": "LiAlH₄ vs DIBAL-H",
+   "blocks": [
+    {
+     "img": "img/vs-nitrile.png",
+     "alt": "Ethanenitrile: LiAlH4 gives ethanamine, DIBAL-H gives ethanal",
+     "caption": "Nitrile: LiAlH₄ → amine; DIBAL-H → aldehyde"
+    },
+    {
+     "img": "img/vs-ester.png",
+     "alt": "Ethyl ethanoate: LiAlH4 gives ethanol, DIBAL-H at −78 °C gives ethanal",
+     "caption": "Ester: LiAlH₄ → alcohol; DIBAL-H → aldehyde"
+    },
+    {
+     "p": "LiAlH₄ (AlH₄⁻, four H⁻) never stops: esters go to alcohols and nitriles to amines. DIBAL-H (one H⁻, 1 eq, −78 °C) stops both at the aldehyde."
+    }
+   ]
+  }
+ ],
+ "simulation": {
+  "decision": "NOT_REQUIRED",
+  "reason": "A reagent's scope and mechanism, drawn step by step in the video and notes; no continuous variable to explore."
+ },
+ "related": [
+  "nabh4",
+  "lialh4",
+  "lindlar-catalyst",
+  "catalytic-hydrogenation"
+ ],
+ "pyq": [
+  {
+   "exam": "JEE Main 2021 (25 February, Shift 1)",
+   "q": "Which one of the following reactions will not form acetaldehyde?",
+   "options": [
+    "CH₃CH₂OH with CrO₃–H₂SO₄",
+    "CH₂=CH₂ + O₂ with Pd(II)/Cu(II), H₂O",
+    "CH₃CN with (i) DIBAL-H (ii) H₂O",
+    "CH₃CH₂OH with Cu at 573 K"
+   ],
+   "answer": 0,
+   "explain": "CrO₃–H₂SO₄ oxidises ethanol on to acetic acid. DIBAL-H turns CH₃CN into the imine–Al salt and then CH₃CHO; the Wacker process and Cu at 573 K also give acetaldehyde."
+  },
+  {
+   "exam": "JEE Main 2021 (26 August, Shift 2)",
+   "q": "Match List I (reaction) with List II (reagent): (a) CH₃COOCH₂CH₃ → CH₃CH₂OH; (b) CH₃COOCH₃ → CH₃CHO; (c) CH₃C≡N → CH₃CHO; (d) CH₃C≡N → CH₃COCH₃. (I) CH₃MgBr / H₃O⁺ (one equivalent); (II) H₂SO₄ / H₂O; (III) DIBAL-H / H₂O; (IV) SnCl₂, HCl / H₂O.",
+   "options": [
+    "(a)–(II), (b)–(III), (c)–(IV), (d)–(I)",
+    "(a)–(II), (b)–(IV), (c)–(III), (d)–(I)",
+    "(a)–(III), (b)–(II), (c)–(I), (d)–(IV)",
+    "(a)–(IV), (b)–(II), (c)–(III), (d)–(I)"
+   ],
+   "answer": 0,
+   "explain": "Ester hydrolysis (II); ester → aldehyde with DIBAL-H (III); nitrile → aldehyde by Stephen reduction (IV); nitrile + CH₃MgBr → ketone (I)."
+  }
+ ]
+}
