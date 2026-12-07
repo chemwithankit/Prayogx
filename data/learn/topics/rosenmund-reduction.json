@@ -1,0 +1,256 @@
+{
+ "status": "ready",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Reducing Agents Series",
+ "video": {
+  "pending": true
+ },
+ "thumb": "thumb.jpg",
+ "id": "LEARN-RAS-06-ROSENMUND",
+ "slug": "rosenmund-reduction",
+ "topic": "Rosenmund reduction",
+ "title": "Rosenmund Reduction: Acid Chloride to Aldehyde",
+ "series": 523,
+ "studioJob": "rs06-rosenmund",
+ "reelId": "STUDIO-RS06-ROSENMUND",
+ "summary": "Reducing Agents Series, reel 6. In Rosenmund reduction an acid chloride is hydrogenated over palladium on barium sulphate: the C–Cl bond breaks, Cl is replaced by H and the aldehyde is formed with HCl. BaSO₄ (often with sulphur or quinoline) poisons the Pd so the aldehyde is not reduced further. Formaldehyde and ketones cannot be made this way.",
+ "notes": {
+  "pdf": "notes.pdf",
+  "title": "Rosenmund Reduction",
+  "blurb": "the reaction and the bond that breaks, the poisoned catalyst, the steps on Pd, acid → acid chloride → aldehyde, exam facts, reagent comparison, aldehyde name reactions, examples"
+ },
+ "worksheetKind": "cbse",
+ "worksheetCount": 10,
+ "dppCount": 16,
+ "tags": [
+  "Rosenmund reduction",
+  "acid chloride to aldehyde",
+  "Pd–BaSO₄",
+  "poisoned catalyst",
+  "aldehyde preparation",
+  "name reactions"
+ ],
+ "keyPoints": [
+  "Acid chloride + **H₂, Pd–BaSO₄** → **aldehyde** + HCl: only the **C–Cl** bond breaks.",
+  "**BaSO₄** (with S or quinoline) **poisons** Pd, so the aldehyde is not reduced to the alcohol.",
+  "**Formaldehyde cannot be made**: formyl chloride, HCOCl, is unstable.",
+  "Rosenmund always gives an **aldehyde**, never a ketone.",
+  "Acid → aldehyde in two steps: **SOCl₂ or PCl₅**, then Rosenmund. LiAlH₄ and NaBH₄ take an acid chloride to the **1° alcohol**."
+ ],
+ "sections": [
+  {
+   "h": "The reaction",
+   "blocks": [
+    {
+     "img": "img/reaction.png",
+     "alt": "Acid chloride plus H2 over Pd–BaSO4 gives an aldehyde plus HCl; the C–Cl bond is marked red and the new C–H bond green",
+     "caption": "R–COCl + H₂ → R–CHO + HCl (Pd–BaSO₄)"
+    },
+    {
+     "p": "Only the C–Cl bond is broken: Cl is replaced by H and leaves as HCl gas. The C=O group is not touched."
+    },
+    {
+     "img": "img/ncert.png",
+     "alt": "Benzoyl chloride reduced by H2 over Pd–BaSO4 to benzaldehyde",
+     "caption": "NCERT: benzoyl chloride → benzaldehyde"
+    }
+   ]
+  },
+  {
+   "h": "The poisoned catalyst",
+   "blocks": [
+    {
+     "p": "Palladium is a very active hydrogenation catalyst. Spread on barium sulphate, and often with a little sulphur or quinoline, its activity is lowered: it still breaks the reactive C–Cl bond but no longer reduces the C=O of the aldehyde. This poison is the brake. Lindlar's catalyst uses the same idea to stop an alkyne at the cis-alkene."
+    },
+    {
+     "img": "img/over-reduction.png",
+     "alt": "Without the poison, benzaldehyde is reduced by H2 over Pd to benzyl alcohol and then to toluene",
+     "caption": "Plain Pd: benzaldehyde → benzyl alcohol → toluene"
+    }
+   ]
+  },
+  {
+   "h": "What happens on the catalyst (simplified)",
+   "blocks": [
+    {
+     "p": "NCERT asks only for the overall change. The usual simplified surface picture has three steps:"
+    },
+    {
+     "img": "img/step-1.png",
+     "alt": "Benzoyl chloride with the C–Cl bond marked; Pd inserts to give the acyl–Pd–Cl species",
+     "caption": "Step 1: Pd breaks into the C–Cl bond (acyl–Pd–Cl)."
+    },
+    {
+     "img": "img/step-2.png",
+     "alt": "The acyl–Pd–Cl species with H2 gives acyl–Pd–H and HCl gas",
+     "caption": "Step 2: H₂ swaps in for Cl; HCl leaves."
+    },
+    {
+     "img": "img/step-3.png",
+     "alt": "Acyl–Pd–H gives benzaldehyde with the new C–H bond marked, and free Pd",
+     "caption": "Step 3: the C–H bond forms; Pd is free again."
+    }
+   ]
+  },
+  {
+   "h": "Where the acid chloride comes from",
+   "blocks": [
+    {
+     "img": "img/acid-to-aldehyde.png",
+     "alt": "Benzoic acid with SOCl2 gives benzoyl chloride, which Rosenmund reduction turns into benzaldehyde",
+     "caption": "Acid → acid chloride → aldehyde"
+    },
+    {
+     "p": "R–COOH + SOCl₂ → R–COCl + SO₂↑ + HCl↑, or R–COOH + PCl₅ → R–COCl + POCl₃ + HCl. So an acid becomes an aldehyde in two steps."
+    }
+   ]
+  },
+  {
+   "h": "Two exam facts",
+   "blocks": [
+    {
+     "img": "img/formyl.png",
+     "alt": "Formyl chloride with H2 over Pd–BaSO4 would give formaldehyde, but formyl chloride is unstable",
+     "caption": "No HCHO: formyl chloride is unstable"
+    },
+    {
+     "p": "Formaldehyde cannot be prepared by Rosenmund reduction because formyl chloride, HCOCl, is not stable (it breaks into CO and HCl). Ketones cannot be prepared either: the reaction only replaces –Cl by –H, so the product is always R–CHO."
+    }
+   ]
+  },
+  {
+   "h": "Acid chlorides with other reagents",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Reagent",
+       "Product from R–COCl"
+      ],
+      "rows": [
+       [
+        "H₂, Pd–BaSO₄ (Rosenmund)",
+        "aldehyde (stops)"
+       ],
+       [
+        "LiAlH₄, then H₃O⁺",
+        "1° alcohol"
+       ],
+       [
+        "NaBH₄",
+        "1° alcohol"
+       ],
+       [
+        "H₂O",
+        "carboxylic acid (hydrolysis)"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Name reactions that give aldehydes",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Name",
+       "Starting compound",
+       "Reagent"
+      ],
+      "rows": [
+       [
+        "Rosenmund",
+        "acid chloride",
+        "H₂, Pd–BaSO₄"
+       ],
+       [
+        "Stephen",
+        "nitrile",
+        "SnCl₂, HCl, then H₃O⁺"
+       ],
+       [
+        "Etard (an oxidation)",
+        "toluene",
+        "CrO₂Cl₂, CS₂, then H₃O⁺"
+       ],
+       [
+        "Gattermann–Koch",
+        "benzene",
+        "CO, HCl, anhyd. AlCl₃ / CuCl"
+       ],
+       [
+        "DIBAL-H",
+        "ester or nitrile",
+        "(i) DIBAL-H, −78 °C (ii) H₂O"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Examples",
+   "blocks": [
+    {
+     "img": "img/ex-ethanal.png",
+     "alt": "Ethanoyl chloride to ethanal",
+     "caption": "Ethanoyl chloride → ethanal"
+    },
+    {
+     "img": "img/ex-butanal.png",
+     "alt": "Butanoyl chloride to butanal",
+     "caption": "Butanoyl chloride → butanal"
+    },
+    {
+     "img": "img/ex-phenylethanal.png",
+     "alt": "Phenylethanoyl chloride to phenylethanal",
+     "caption": "Phenylethanoyl chloride → phenylethanal"
+    },
+    {
+     "img": "img/ex-cyclohexyl.png",
+     "alt": "Cyclohexanecarbonyl chloride to cyclohexanecarbaldehyde",
+     "caption": "Cyclohexanecarbonyl chloride → cyclohexanecarbaldehyde"
+    }
+   ]
+  }
+ ],
+ "simulation": {
+  "decision": "NOT_REQUIRED",
+  "reason": "A named reaction's reagent, bond change and scope, drawn in the video and notes; no continuous variable to explore."
+ },
+ "related": [
+  "dibal-h",
+  "lindlar-catalyst",
+  "lialh4",
+  "nabh4"
+ ],
+ "pyq": [
+  {
+   "exam": "JEE Main 2024 (30 January, Shift 1)",
+   "q": "Benzoyl chloride, with H₂ over Pd–BaSO₄, gives benzaldehyde. This reduction reaction is known as:",
+   "options": [
+    "Rosenmund reduction",
+    "Wolff–Kishner reduction",
+    "Stephen reduction",
+    "Etard reduction"
+   ],
+   "answer": 0,
+   "explain": "An acid chloride hydrogenated over Pd–BaSO₄ to an aldehyde is the Rosenmund reduction. Wolff–Kishner turns C=O into CH₂, Stephen starts from a nitrile, and Etard is an oxidation of toluene."
+  },
+  {
+   "exam": "JEE Main 2022 (27 July, Shift 2)",
+   "q": "Match List I with List II: (A) benzoyl chloride → benzaldehyde with H₂, Pd–BaSO₄; (B) CH₃–CN → CH₃–CHO with SnCl₂/HCl, H₃O⁺; (C) toluene → benzaldehyde with CrO₂Cl₂, H₃O⁺; (D) benzene → benzaldehyde with CO, HCl, anhyd. AlCl₃. (I) Gattermann–Koch reaction; (II) Etard reaction; (III) Stephen reaction; (IV) Rosenmund reaction.",
+   "options": [
+    "A–IV, B–III, C–II, D–I",
+    "A–I, B–II, C–III, D–IV",
+    "A–II, B–III, C–IV, D–I",
+    "A–III, B–II, C–I, D–IV"
+   ],
+   "answer": 0,
+   "explain": "A Rosenmund (IV), B Stephen (III), C Etard (II), D Gattermann–Koch (I)."
+  }
+ ]
+}
