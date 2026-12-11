@@ -1,0 +1,253 @@
+{
+ "status": "ready",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Reducing Agents Series",
+ "video": {
+  "pending": true
+ },
+ "thumb": "thumb.jpg",
+ "id": "LEARN-RAS-08-CLEMMENSEN",
+ "slug": "clemmensen-reduction",
+ "topic": "Clemmensen reduction",
+ "title": "Clemmensen Reduction: C=O to CH₂",
+ "series": 525,
+ "studioJob": "rs08-clemmensen",
+ "reelId": "STUDIO-RS08-CLEMMENSEN",
+ "summary": "Reducing Agents Series, reel 8. In Clemmensen reduction zinc amalgam and concentrated HCl, on heating, reduce the C=O group of an aldehyde or ketone to a –CH₂– group; the oxygen leaves as water. Zinc is the reducing agent. The alcohol is not an intermediate, and because the reaction runs in hot strong acid, acid-sensitive groups such as an –OH next to a ring or an amide change too, while –COOH survives.",
+ "notes": {
+  "pdf": "notes.pdf",
+  "title": "Clemmensen Reduction",
+  "blurb": "the reaction and the bonds that change, zinc amalgam and who reduces, the alcohol myth, the acid trap, the JEE 2023 trap with curved arrows, one ketone with many reagents, acylation + Clemmensen, examples"
+ },
+ "worksheetKind": "cbse",
+ "worksheetCount": 10,
+ "dppCount": 16,
+ "tags": [
+  "Clemmensen reduction",
+  "zinc amalgam",
+  "Zn(Hg), conc. HCl",
+  "C=O to CH₂",
+  "ketone to alkane",
+  "name reactions"
+ ],
+ "keyPoints": [
+  "**Zn(Hg), conc. HCl, heat**: C=O → **–CH₂–**; the O leaves as **water**. Aldehyde –CHO → **–CH₃**.",
+  "**Zn** is the reducing agent (Zn → Zn²⁺ + 2e⁻); HCl gives the H⁺. Zinc amalgam = Zn coated with Hg (from HgCl₂).",
+  "The **alcohol is not** the in-between step: a 2° alcohol is not reduced to the alkane under these conditions.",
+  "Hot conc. acid: a nearby **–OH dehydrates** to C=C, an **amide hydrolyses** to –COOH; **–COOH survives**.",
+  "H₂/Ni, LiAlH₄ and NaBH₄ stop at the **alcohol**; Clemmensen (acid) and Wolff–Kishner (base) remove the oxygen."
+ ],
+ "sections": [
+  {
+   "h": "The reaction",
+   "blocks": [
+    {
+     "img": "img/reaction.png",
+     "alt": "A ketone with Zn(Hg) and conc. HCl on heating gives an alkane plus water; the C=O bond is marked red and the two new C–H bonds green",
+     "caption": "R–CO–R′ → R–CH₂–R′ + H₂O"
+    },
+    {
+     "img": "img/reaction-ald.png",
+     "alt": "An aldehyde R–CHO gives R–CH3",
+     "caption": "R–CHO → R–CH₃"
+    },
+    {
+     "p": "Both bonds to oxygen go and two C–H bonds form. The carbon skeleton does not change."
+    },
+    {
+     "img": "img/acetophenone.png",
+     "alt": "Acetophenone reduced by Zn(Hg) and conc. HCl to ethylbenzene",
+     "caption": "Acetophenone → ethylbenzene"
+    }
+   ]
+  },
+  {
+   "h": "The reagent and who reduces",
+   "blocks": [
+    {
+     "p": "Zinc amalgam, Zn(Hg), is zinc coated with a thin layer of mercury, made by shaking zinc granules with mercury(II) chloride solution. It gives a clean, active zinc surface and cuts down the side reaction of zinc with HCl to give hydrogen."
+    },
+    {
+     "p": "Zinc is the reducing agent: Zn → Zn²⁺ + 2e⁻. HCl supplies the H⁺ and the oxygen leaves as water. Overall: R–CO–R′ + 2 Zn + 4 HCl → R–CH₂–R′ + 2 ZnCl₂ + H₂O. The reaction happens on the zinc surface; its exact mechanism is not in the syllabus."
+    },
+    {
+     "p": "The alcohol is not the in-between step: a 2° alcohol under the same conditions is generally not reduced to the alkane. Never write C=O → CH–OH → CH₂ for Clemmensen."
+    }
+   ]
+  },
+  {
+   "h": "The acid trap: what else changes",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Group in the molecule",
+       "In hot conc. HCl"
+      ],
+      "rows": [
+       [
+        "C=O of aldehyde / ketone",
+        "→ CH₂ (the reduction)"
+       ],
+       [
+        "–OH (2° / 3°, especially next to a ring)",
+        "loses water → C=C (dehydration)"
+       ],
+       [
+        "–CONH₂ (amide)",
+        "hydrolysed → –COOH + NH₄⁺"
+       ],
+       [
+        "–COOH (carboxylic acid)",
+        "unchanged"
+       ]
+      ]
+     }
+    },
+    {
+     "img": "img/amide.png",
+     "alt": "4-Oxopentanamide under Clemmensen conditions gives pentanoic acid",
+     "caption": "Amide hydrolysed, ketone → CH₂"
+    },
+    {
+     "img": "img/keto-acid.png",
+     "alt": "4-Oxopentanoic acid gives pentanoic acid",
+     "caption": "–COOH survives"
+    },
+    {
+     "p": "For an acid-sensitive molecule the C=O is removed in base instead (Wolff–Kishner: NH₂NH₂, KOH, ethylene glycol, heat)."
+    }
+   ]
+  },
+  {
+   "h": "The JEE trap, solved: OH next to a ring",
+   "blocks": [
+    {
+     "img": "img/pyq.png",
+     "alt": "C6H5–CH(OH)–CH(CH3)–CH2–CHO heated with Zn(Hg) and conc. HCl",
+     "caption": "The –CHO becomes –CH₃; the –OH does not survive the hot acid."
+    },
+    {
+     "img": "img/step-1.png",
+     "alt": "The lone pair on the OH oxygen picks up H+",
+     "caption": "Step 1: H⁺ adds to the OH."
+    },
+    {
+     "img": "img/step-2.png",
+     "alt": "The C–O bond breaks, water leaves and a benzylic carbocation forms",
+     "caption": "Step 2: water leaves; a benzylic carbocation forms."
+    },
+    {
+     "img": "img/step-3.png",
+     "alt": "H+ leaves the neighbouring carbon and a C=C conjugated with the ring forms",
+     "caption": "Step 3: H⁺ leaves the next carbon; the C=C is conjugated with the ring."
+    },
+    {
+     "p": "Product: C₆H₅–CH=C(CH₃)–C₂H₅. The CH₃ stays on its own carbon, so the answer is B only."
+    }
+   ]
+  },
+  {
+   "h": "One ketone, many reagents",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Reagent on R–CO–R′",
+       "Product"
+      ],
+      "rows": [
+       [
+        "H₂ / Ni, LiAlH₄, NaBH₄",
+        "2° alcohol (O stays)"
+       ],
+       [
+        "Zn(Hg), conc. HCl, Δ (Clemmensen, acid)",
+        "–CH₂– (O removed)"
+       ],
+       [
+        "NH₂NH₂, KOH, ethylene glycol, Δ (Wolff–Kishner, base)",
+        "–CH₂– (O removed)"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "h": "Acylation + Clemmensen: a straight chain on a ring",
+   "blocks": [
+    {
+     "img": "img/acylation.png",
+     "alt": "Benzene with propanoyl chloride and AlCl3 gives propiophenone, which Clemmensen reduction turns into propylbenzene",
+     "caption": "Benzene → propiophenone → propylbenzene"
+    },
+    {
+     "p": "Direct Friedel–Crafts alkylation with a propyl halide rearranges to isopropylbenzene. Acylation does not rearrange, and Clemmensen then removes the C=O."
+    }
+   ]
+  },
+  {
+   "h": "Examples",
+   "blocks": [
+    {
+     "img": "img/ex-propanal.png",
+     "alt": "Propanal to propane",
+     "caption": "Propanal → propane"
+    },
+    {
+     "img": "img/ex-butanone.png",
+     "alt": "Butanone to butane",
+     "caption": "Butanone → butane"
+    },
+    {
+     "img": "img/ex-cyclohexanone.png",
+     "alt": "Cyclohexanone to cyclohexane",
+     "caption": "Cyclohexanone → cyclohexane"
+    },
+    {
+     "img": "img/ex-benzaldehyde.png",
+     "alt": "Benzaldehyde to toluene",
+     "caption": "Benzaldehyde → toluene"
+    }
+   ]
+  }
+ ],
+ "simulation": {
+  "decision": "NOT_REQUIRED",
+  "reason": "A named reaction's reagent, bond change and acid side reactions, drawn in the video and notes; no continuous variable to explore."
+ },
+ "related": [
+  "stephen-reduction",
+  "rosenmund-reduction",
+  "nabh4",
+  "lialh4"
+ ],
+ "pyq": [
+  {
+   "exam": "JEE Main 2023 (11 April, Shift 2)",
+   "q": "The major product formed when C₆H₅–CH(OH)–CH(CH₃)–CH₂–CHO is heated with Zn(Hg)/HCl is: A. C₆H₅–CH(OH)–CH(CH₃)–C₂H₅; B. C₆H₅–CH=C(CH₃)–C₂H₅; C. C₆H₅–C(CH₃)=CH–C₂H₅; D. 3-methyl-2-phenyltetrahydrofuran.",
+   "options": [
+    "B only",
+    "A only",
+    "C only",
+    "D only"
+   ],
+   "answer": 0,
+   "explain": "Clemmensen turns –CHO into –CH₃. The benzylic –OH is protonated in the hot acid, leaves as water, and the benzylic cation loses H⁺ from the next carbon to give the C=C conjugated with the ring: B. C has the CH₃ on the wrong carbon."
+  },
+  {
+   "exam": "JEE Main 2023 (30 January, Shift 2)",
+   "q": "Assertion A: 4-hydroxy-4-methylpentan-2-one can be easily reduced using Zn–Hg/HCl to 2-methylpentan-2-ol. Reason R: Zn–Hg/HCl is used to reduce a carbonyl group to a –CH₂– group.",
+   "options": [
+    "A is false but R is true",
+    "A is true but R is false",
+    "Both A and R are true but R is not the correct explanation of A",
+    "Both A and R are true and R is the correct explanation of A"
+   ],
+   "answer": 0,
+   "explain": "R is true, but the 3° –OH dehydrates in hot conc. HCl, so the hydroxy alkane in A is not obtained: A is false."
+  }
+ ]
+}
