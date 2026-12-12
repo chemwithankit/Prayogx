@@ -1,0 +1,253 @@
+{
+ "status": "ready",
+ "class": 12,
+ "subject": "Chemistry",
+ "chapter": "Reducing Agents Series",
+ "video": {
+  "pending": true
+ },
+ "thumb": "thumb.jpg",
+ "id": "LEARN-RAS-09-WOLFF-KISHNER",
+ "slug": "wolff-kishner-reduction",
+ "topic": "Wolff–Kishner reduction",
+ "title": "Wolff–Kishner Reduction: C=O to CH₂ in Base",
+ "series": 526,
+ "studioJob": "rs09-wolff-kishner",
+ "reelId": "STUDIO-RS09-WOLFF-KISHNER",
+ "summary": "Reducing Agents Series, reel 9. In Wolff–Kishner reduction hydrazine forms a hydrazone with the C=O of an aldehyde or ketone, and heating with KOH in ethylene glycol turns it into a –CH₂– group as N₂ gas leaves. It works in hot strong base: –OH, C=C and the benzene ring survive, while C–Cl, esters and amides do not. Afraid of acid, use Wolff–Kishner; afraid of base, use Clemmensen.",
+ "notes": {
+  "pdf": "notes.pdf",
+  "title": "Wolff–Kishner Reduction",
+  "blurb": "the NCERT two-step reaction, pattern 1 with examples, why ethylene glycol, the survival test in hot base, choosing Clemmensen or Wolff–Kishner, three JEE questions solved by pattern, one ketone with many reagents"
+ },
+ "worksheetKind": "cbse",
+ "worksheetCount": 10,
+ "dppCount": 16,
+ "tags": [
+  "Wolff–Kishner reduction",
+  "hydrazine",
+  "NH₂NH₂, KOH, ethylene glycol",
+  "C=O to CH₂",
+  "ketone to alkane",
+  "Clemmensen vs Wolff–Kishner",
+  "name reactions"
+ ],
+ "keyPoints": [
+  "**NH₂NH₂, then KOH in ethylene glycol, heat**: C=O → **–CH₂–**; aldehyde –CHO → **–CH₃**. Same carbons, O out, 2 H in.",
+  "Two steps: C=O + NH₂NH₂ → **hydrazone** (C=N–NH₂) + H₂O; hydrazone + KOH, Δ → –CH₂– + **N₂↑**.",
+  "**Ethylene glycol** boils at about 197 °C, so the mixture can be heated to about 200 °C.",
+  "Hot base: **–OH, C=C, benzene ring survive**; **C–Cl, esters, amides do not**.",
+  "Afraid of **acid** → Wolff–Kishner; afraid of **base** → Clemmensen. H₂/Ni, LiAlH₄ and NaBH₄ stop at the alcohol."
+ ],
+ "sections": [
+  {
+   "h": "The reaction",
+   "blocks": [
+    {
+     "img": "img/reaction.png",
+     "alt": "A ketone reacts with hydrazine to give a hydrazone, which with KOH in ethylene glycol on heating gives –CH2– and nitrogen gas",
+     "caption": "C=O → hydrazone → –CH₂– + N₂"
+    },
+    {
+     "p": "Hydrazine condenses with the C=O and gives a hydrazone (C=N–NH₂), losing water. Heating the hydrazone with KOH in ethylene glycol releases nitrogen gas and leaves –CH₂–. In exam questions the reagent is written in one line: NH₂NH₂, KOH, ethylene glycol, heat."
+    }
+   ]
+  },
+  {
+   "h": "Pattern 1: erase C=O, write CH₂",
+   "blocks": [
+    {
+     "p": "The carbon skeleton does not change. A ketone gives an alkane; an aldehyde's –CHO becomes –CH₃."
+    },
+    {
+     "img": "img/ex-acetophenone.png",
+     "alt": "Acetophenone gives ethylbenzene",
+     "caption": "Acetophenone → ethylbenzene"
+    },
+    {
+     "img": "img/ex-cyclohexanone.png",
+     "alt": "Cyclohexanone gives cyclohexane",
+     "caption": "Cyclohexanone → cyclohexane"
+    },
+    {
+     "img": "img/ex-propanal.png",
+     "alt": "Propanal gives propane",
+     "caption": "Propanal → propane"
+    },
+    {
+     "img": "img/ex-benzaldehyde.png",
+     "alt": "Benzaldehyde gives toluene",
+     "caption": "Benzaldehyde → toluene"
+    }
+   ]
+  },
+  {
+   "h": "Why ethylene glycol?",
+   "blocks": [
+    {
+     "p": "The second step needs about 200 °C. Water boils at 100 °C; ethylene glycol (HO–CH₂–CH₂–OH) boils at about 197 °C, so the mixture can be heated that hot. It also dissolves both KOH and the organic compound."
+    }
+   ]
+  },
+  {
+   "h": "Pattern 2: the survival test",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Group in the molecule",
+       "In hot KOH, about 200 °C"
+      ],
+      "rows": [
+       [
+        "C=O of aldehyde / ketone",
+        "→ CH₂ (the reduction)"
+       ],
+       [
+        "–OH (alcohol)",
+        "survives"
+       ],
+       [
+        "isolated C=C",
+        "survives"
+       ],
+       [
+        "benzene ring",
+        "survives"
+       ],
+       [
+        "C–Cl (alkyl halide)",
+        "does not survive (HCl is eliminated or Cl is replaced)"
+       ],
+       [
+        "–COOR (ester)",
+        "does not survive (hydrolysed to –COO⁻)"
+       ],
+       [
+        "–CONH₂ (amide)",
+        "does not survive (hydrolysed to –COO⁻ + NH₃)"
+       ]
+      ]
+     }
+    },
+    {
+     "img": "img/survive-alkene.png",
+     "alt": "Pent-4-en-2-one gives pent-1-ene; the C=C is kept",
+     "caption": "The C=C survives"
+    },
+    {
+     "img": "img/lost-ester.png",
+     "alt": "Ethyl 4-oxopentanoate gives the pentanoate ion; the ester is hydrolysed",
+     "caption": "The ester does not survive"
+    }
+   ]
+  },
+  {
+   "h": "Pattern 3: choose the reagent",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "",
+       "Clemmensen",
+       "Wolff–Kishner"
+      ],
+      "rows": [
+       [
+        "Reagent",
+        "Zn(Hg), conc. HCl, Δ",
+        "NH₂NH₂, KOH, ethylene glycol, Δ"
+       ],
+       [
+        "Medium",
+        "hot, strong acid",
+        "hot, strong base"
+       ],
+       [
+        "Result",
+        "C=O → CH₂",
+        "C=O → CH₂"
+       ],
+       [
+        "Use it when the molecule is…",
+        "afraid of base (ester, C–Cl, amide)",
+        "afraid of acid (–OH that can dehydrate)"
+       ]
+      ]
+     }
+    },
+    {
+     "img": "img/choose-base.png",
+     "alt": "4-Hydroxy-4-methylpentan-2-one gives 2-methylpentan-2-ol under Wolff–Kishner conditions",
+     "caption": "The 3° –OH is safe in base"
+    },
+    {
+     "p": "With Clemmensen, the 3° –OH of this molecule is protonated in the hot acid and leaves as water, so 2-methylpentan-2-ol is not obtained."
+    }
+   ]
+  },
+  {
+   "h": "One ketone, many reagents",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Reagent on R–CO–R′",
+       "Product"
+      ],
+      "rows": [
+       [
+        "H₂ / Ni, LiAlH₄, NaBH₄",
+        "2° alcohol (O stays)"
+       ],
+       [
+        "Zn(Hg), conc. HCl, Δ (Clemmensen, acid)",
+        "–CH₂– (O removed)"
+       ],
+       [
+        "NH₂NH₂, KOH, ethylene glycol, Δ (Wolff–Kishner, base)",
+        "–CH₂– (O removed)"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "simulation": {
+  "decision": "NOT_REQUIRED",
+  "reason": "A named reaction's reagent, bond change and group survival, drawn in the video and notes; no continuous variable to explore."
+ },
+ "related": [
+  "clemmensen-reduction",
+  "nabh4",
+  "lialh4",
+  "rosenmund-reduction"
+ ],
+ "pyq": [
+  {
+   "exam": "JEE Main 2023 (11 April, Shift 2)",
+   "q": "Assertion A: 3-chloro-4-methylpentan-2-one can be subjected to Wolff–Kishner reduction to give 3-chloro-2-methylpentane. Reason R: Wolff–Kishner reduction is used to convert a C=O group into a CH₂ group.",
+   "options": [
+    "A is true but R is false",
+    "A is false but R is true",
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true and R is NOT the correct explanation of A"
+   ],
+   "answer": 1,
+   "explain": "R is the definition of the reaction. A is false: in hot KOH the C–Cl does not survive (HCl is eliminated or Cl is replaced)."
+  },
+  {
+   "exam": "JEE Main 2023 (24 January, Shift 2)",
+   "q": "Statement I: 4-oxopentanamide under Clemmensen reduction conditions will give pentanoic acid. Statement II: 3-chloro-5-methylhexan-2-one under Wolff–Kishner reduction conditions will give 4-chloro-2-methylhexane. Choose the correct answer.",
+   "options": [
+    "Statement I is false but Statement II is true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Both Statement I and Statement II are true"
+   ],
+   "answer": 2,
+   "explain": "I is true: the hot acid hydrolyses the amide to –COOH and the ketone becomes CH₂. II is false: the C–Cl is lost in hot KOH."
+  }
+ ]
+}
